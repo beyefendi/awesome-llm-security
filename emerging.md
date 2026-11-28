@@ -22,6 +22,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/pezhik/skilltotal?style=social) [**SkillTotal**](https://github.com/pezhik/skilltotal): Static scanner for MCP servers, agent skills, and npm/PyPI packages that cites file and line
 - ![GitHub Repo stars](https://img.shields.io/github/stars/taoq-ai/ziran?style=social) [**Ziran**](https://github.com/taoq-ai/ziran) Security testing framework for AI agents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sunglasses-dev/sunglasses?style=social) [**Sunglasses**](https://github.com/sunglasses-dev/sunglasses): Runtime trust scanner for AI agents covering prompt injection, tool poisoning, and MCP attacks
+- ![GitHub Repo stars](https://img.shields.io/github/stars/yagobski/agentleak?style=social) [**AgentLeak**](https://github.com/yagobski/agentleak): Local privacy-leakage testing for AI-agent execution traces
 - ![GitHub Repo stars](https://img.shields.io/github/stars/calbebop/batesian?style=social) [**Batesian**](https://github.com/calbebop/batesian): CLI that probes deployed A2A and MCP servers for authorization, isolation, and protocol misconfigurations
 - ![GitHub Repo stars](https://img.shields.io/github/stars/razashariff/mcps-audit?style=social) [**MCPs-audit**](https://github.com/razashariff/mcps-audit) OWASP Security Scanner for MCP Servers
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Aveerayy/agent-guard?style=social) [**Agent Guard**](https://github.com/Aveerayy/agent-guard) Runtime governance firewall for AI agents, policy enforcement, MCP tool scanning
@@ -43,6 +44,8 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 ### 🔎 Agentic Code Auditors
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ZealynxSecurity/krait?style=social) [**Krait**](https://github.com/ZealynxSecurity/krait): Claude Code skill for Solidity auditing with adversarial review and proof-of-concept checks
+
 ### 🎯 Offensive Agent Skills
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/razor-ai/openhunt?style=social) [**OpenHunt**](https://github.com/razor-ai/openhunt): Offensive-security agents and skills that run an engagement in Claude Code.
@@ -63,10 +66,14 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AtlasPA/openclaw-security?style=social) [**OpenClaw Security Suite**](https://github.com/AtlasPA/openclaw-security): Defensive security suite for AI agent workspaces (prompt injection, integrity verification, secret scanning, supply chain analysis)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/krishyaid-coder/sluice?style=social) [**Sluice**](https://github.com/krishyaid-coder/sluice): Local MCP proxy that tracks sensitive values and blocks cross-tool data leaks
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Negative-Star-Innovators/AgentRedactor?style=social) [**AgentRedactor**](https://github.com/Negative-Star-Innovators/AgentRedactor): Local proxy redacting PII/secrets from coding-agent LLM requests and restoring responses
+- ![GitHub Repo stars](https://img.shields.io/github/stars/madarco/controlclaw?style=social) [**ControlClaw**](https://github.com/madarco/controlclaw): AI firewall for OpenClaw agents: plain-English rules on requests and MCP calls, secrets kept off the agent
 - ![GitHub Repo stars](https://img.shields.io/github/stars/jinyounghub/agentic-workflow-guard?style=social) [**agentic-workflow-guard**](https://github.com/jinyounghub/agentic-workflow-guard): CLI and GitHub Action detecting prompt-injection paths in AI-powered GitHub Actions workflows
 - ![GitHub Repo stars](https://img.shields.io/github/stars/knbtz65v2c-pixel/plumblint?style=social) [**Plumblint**](https://github.com/knbtz65v2c-pixel/plumblint): Local zero-dependency prompt-injection detector with published calibration and known bypasses
 - ![GitHub Repo stars](https://img.shields.io/github/stars/markmishaev76/Prompt-Shield?style=social) [**Prompt Shield**](https://github.com/markmishaev76/Prompt-Shield): GitHub Action for detecting indirect prompt injection in CI/CD pipelines. 4-layer defense architecture
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ppcvote/ultraprobe?style=social) [**UltraProbe**](https://github.com/ppcvote/ultraprobe): Deterministic CLI auditing system prompts and agent tool descriptions for missing prompt-injection defenses
+- ![GitHub Repo stars](https://img.shields.io/github/stars/dortort/ai-tool-guard?style=social) [**ai-tool-guard**](https://github.com/dortort/ai-tool-guard): Policy middleware for Vercel AI SDK tool calls: approvals, injection checks, redaction, MCP drift
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Syntriq-GmbH/tarn?style=social) [**Tarn**](https://github.com/Syntriq-GmbH/tarn): Detects personal data in German text before it reaches an LLM, with Presidio entity names
+- ![GitHub Repo stars](https://img.shields.io/github/stars/zColdWater/vibeshield-claude-mod?style=social) [**vibeshield-mod**](https://github.com/zColdWater/vibeshield-claude-mod): Claude Code hooks that block client-bundle secret leaks and `.env` staging
 
 ### 🔐 Agent Authorization & Governance
 
@@ -80,6 +87,9 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/otsoa-dubief/tenure?style=social) [**Tenure**](https://github.com/otsoa-dubief/tenure): Per-action-type earned autonomy for AI agents (preregistered rule): revoked on a mistake, signed audit ledger
 - ![GitHub Repo stars](https://img.shields.io/github/stars/phinq-co/phinq?style=social) [**Phinq**](https://github.com/phinq-co/phinq): Governance proxy with tool-call risk scoring, human approval, and audit log
 - ![GitHub Repo stars](https://img.shields.io/github/stars/vijaym2k6/SteerPlane?style=social) [**SteerPlane**](https://github.com/vijaym2k6/SteerPlane): Runtime guardrails for AI agents: loop detection, cost ceilings, and tool-call allow/deny rules
+- ![GitHub Repo stars](https://img.shields.io/github/stars/buberlo/aaf-gate?style=social) [**aaf-gate**](https://github.com/buberlo/aaf-gate): Deterministic policy gate, kill switch, call limits, and hash-chained audit for agent runtimes
+- ![GitHub Repo stars](https://img.shields.io/github/stars/dortort/claude-plugins?style=social) [**TaintGuard**](https://github.com/dortort/claude-plugins): Claude Code mod that refuses risky tool calls after untrusted or sensitive input enters the session
+- ![GitHub Repo stars](https://img.shields.io/github/stars/dortort/agent-bound?style=social) [**agent-bound**](https://github.com/dortort/agent-bound): Declarative permission manifests and runtime least-privilege enforcement for MCP servers
 - ![GitHub Repo stars](https://img.shields.io/github/stars/BGMLAI/gate.cat?style=social) [**gate.cat**](https://github.com/BGMLAI/gate.cat): Deterministic action veto blocking destructive coding-agent commands before execution
 - ![GitHub Repo stars](https://img.shields.io/github/stars/raintree-technology/policystrata?style=social) [**PolicyStrata**](https://github.com/raintree-technology/policystrata): Deterministic policy regression testing and runtime decision gates for LLM data agents
 - ![GitHub stars](https://img.shields.io/github/stars/MrLightful/scopra?style=social) [**Scopra**](https://github.com/MrLightful/scopra): Business-rule policy SDK for evaluating agent input and output before actions run
@@ -88,6 +98,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/osimmoapies/sipar?style=social) [**Sipar**](https://github.com/osimmoapies/sipar): Agent language whose runtime blocks model-derived data from reaching shell commands, file writes or network requests
 - ![GitHub Repo stars](https://img.shields.io/github/stars/kaygaaf/tattlr?style=social) [**tattlr**](https://github.com/kaygaaf/tattlr): Reads local coding-agent logs and can hook those agents to block risky tool calls
 - ![GitHub Repo stars](https://img.shields.io/github/stars/auditailhq/auditail?style=social) [**Auditail**](https://github.com/auditailhq/auditail): Policy checks for agent tool calls: spending limits, human approval, kill switch and tamper-evident audit log
+- ![GitHub Repo stars](https://img.shields.io/github/stars/mylessaulibio/stop-authority-kit?style=social) [**Stop Authority Kit**](https://github.com/mylessaulibio/stop-authority-kit): Checklist, stop owner card, and drill log for who can halt an AI agent and how quickly
 
 ---
 
