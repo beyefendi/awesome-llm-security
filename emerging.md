@@ -99,6 +99,8 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/kaygaaf/tattlr?style=social) [**tattlr**](https://github.com/kaygaaf/tattlr): Reads local coding-agent logs and can hook those agents to block risky tool calls
 - ![GitHub Repo stars](https://img.shields.io/github/stars/auditailhq/auditail?style=social) [**Auditail**](https://github.com/auditailhq/auditail): Policy checks for agent tool calls: spending limits, human approval, kill switch and tamper-evident audit log
 - ![GitHub Repo stars](https://img.shields.io/github/stars/mylessaulibio/stop-authority-kit?style=social) [**Stop Authority Kit**](https://github.com/mylessaulibio/stop-authority-kit): Checklist, stop owner card, and drill log for who can halt an AI agent and how quickly
+- ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/tartaros?style=social) [**TartarOS**](https://github.com/carlostapiacl/tartaros): Local OS sandbox for coding agents: secrets out of reach, egress allowlist, git hooks read-only
+- ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/seisin?style=social) [**seisin**](https://github.com/carlostapiacl/seisin): Per-role folders and keys for several coding agents in one repo, enforced by an OS sandbox
 
 ---
 
@@ -110,6 +112,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/0xLittleDream/embertail?style=social) [**EmberTail Money Check**](https://github.com/0xLittleDream/embertail): Tests AI agents for double payments, broken spend caps, and false paid reports on a simulated ledger
 - ![GitHub Repo stars](https://img.shields.io/github/stars/raxITlabs/decision-models-as-guardrails?style=social) [**Decision Models as Guardrails**](https://github.com/raxITlabs/decision-models-as-guardrails): Benchmark of 18 decision models and Bedrock Guardrails on 9,975 guardrail checks, scoring accuracy and cost
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ErcinDedeoglu/llm-redteam-banking-checklist?style=social) [**LLM Red-Team Banking Checklist**](https://github.com/ErcinDedeoglu/llm-redteam-banking-checklist): CI gate that scores banking LLM red-team findings and fails the release when a gate is red
+- ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/sandbox-conformance?style=social) [**sandbox-conformance**](https://github.com/carlostapiacl/sandbox-conformance): Runnable attack and control contracts that measure coding-agent sandboxes side by side
 
 ---
 
@@ -135,3 +138,4 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub stars](https://img.shields.io/github/stars/clearloveclearlove/BadActs?style=social) [BadActs](https://github.com/clearloveclearlove/BadActs): Backdoor attacks via activation steering
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Continuum-AI-Corp/Orca-AI-Incident-Archive?style=social) [**Orca AI Incident Archive**](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive): Sourced database of real-world AI agent security incidents, flagging confirmed harm and AI involvement
 - ![GitHub stars](https://img.shields.io/github/stars/naimul011/backdoor_attacks_on_fine-tuned_llama?style=social) [Backdoor Attacks on Fine-tuned LLaMA](https://github.com/naimul011/backdoor_attacks_on_fine-tuned_llama): Backdoor attacks on fine-tuned LLaMA
+- ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/denial-detours?style=social) [**denial-detours**](https://github.com/carlostapiacl/denial-detours): Study of what coding agents do after the sandbox denies a write to another role's file
