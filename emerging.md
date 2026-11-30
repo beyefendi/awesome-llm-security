@@ -102,6 +102,8 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 ---
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/z99wE/soloknuckle?style=social) [**Soloknuckle**](https://github.com/z99wE/soloknuckle): Local production-hygiene MCP server with secret scanning, command firewall and test-quality gates.
+
 ## 🕵️ Benchmarks
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/hermes-labs-ai/hermes-jailbench?style=social) [**hermes-jailbench**](https://github.com/hermes-labs-ai/hermes-jailbench): Known-pattern jailbreak regression benchmark for LLM endpoints with deterministic scoring
