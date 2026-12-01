@@ -18,6 +18,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 ### 🤖 MCP & Agent Scanners
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/devlab-group/mcp-scanner?style=social) [**DevLab MCP Scanner**](https://github.com/devlab-group/mcp-scanner): Scanner for MCP source code, npm/PyPI packages and live servers; traces tool inputs to sinks, reports coverage gaps
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ArmorerLabs/Armorer-Guard?style=social) [**Armorer Guard**](https://github.com/ArmorerLabs/Armorer-Guard) Local Rust scanner for AI-agent prompt injection and dangerous tool-call context
 - ![GitHub Repo stars](https://img.shields.io/github/stars/pezhik/skilltotal?style=social) [**SkillTotal**](https://github.com/pezhik/skilltotal): Static scanner for MCP servers, agent skills, and npm/PyPI packages that cites file and line
 - ![GitHub Repo stars](https://img.shields.io/github/stars/taoq-ai/ziran?style=social) [**Ziran**](https://github.com/taoq-ai/ziran) Security testing framework for AI agents
