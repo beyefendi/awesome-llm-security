@@ -74,6 +74,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dortort/ai-tool-guard?style=social) [**ai-tool-guard**](https://github.com/dortort/ai-tool-guard): Policy middleware for Vercel AI SDK tool calls: approvals, injection checks, redaction, MCP drift
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Syntriq-GmbH/tarn?style=social) [**Tarn**](https://github.com/Syntriq-GmbH/tarn): Detects personal data in German text before it reaches an LLM, with Presidio entity names
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zColdWater/vibeshield-claude-mod?style=social) [**vibeshield-mod**](https://github.com/zColdWater/vibeshield-claude-mod): Claude Code hooks that block client-bundle secret leaks and `.env` staging
+- ![GitHub Repo stars](https://img.shields.io/github/stars/argus-forge/grounded-screen?style=social) [**grounded-screen**](https://github.com/argus-forge/grounded-screen): Screen tool results for prompt injection before your agent reads them
 
 ### 🔐 Agent Authorization & Governance
 
