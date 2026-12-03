@@ -276,6 +276,8 @@
 - [**Praesidia**](https://praesidia.ai/): Tool permissions, approvals and signed decision records for agent and MCP calls routed through Praesidia
 - [**Scalekit**](https://www.scalekit.com/): Per-user scoped OAuth and tool-level authorization for agents across 600+ apps, with audit logs of every call
 - [**MAQPNA**](https://maqpna.com/): Self-hosted agent runtime: sandboxed sessions, default-deny tool policy, human approvals and a hash-chained audit log
+- [**kosa8**](https://kosa8.com): MicroVM sandboxes for AI agents: egress allow-list, keys outside the sandbox, human approvals, and a signed audit log
+- [**Vidai Control Room**](https://vidaicontrol.com/platform/): AI gateway in your own network enforcing budgets, PII masking and model rules per team, agent or key
 
 ---
 
