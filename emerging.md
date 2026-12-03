@@ -8,7 +8,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 ## 🛠️ Tools
 
-![misused](https://img.shields.io/badge/misused-b91c1c?style=flat-square) A vendor, CERT, or government report names the project in a real operation.
+![misused](https://img.shields.io/badge/misused-b91c1c?style=flat) A vendor, CERT, or government report names the project in a real operation.
 
 ### 🧰 Multi-Purpose Model Scanners
 
@@ -40,7 +40,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 ### 🗡️ Autonomous Pentest Agents
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/scadastrangelove/rust-in-peace?style=social) [**rust-in-peace**](https://github.com/scadastrangelove/rust-in-peace): Agent-assisted vulnerability discovery for Rust, Android APKs, and AI agents.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/kuaiyelink/HalberdStrike?style=social) ![misused](https://img.shields.io/badge/misused-b91c1c?style=flat-square) [**HalberdStrike**](https://github.com/kuaiyelink/HalberdStrike): Pentest harness based on PentestGPT.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/kuaiyelink/HalberdStrike?style=social) [**HalberdStrike**](https://github.com/kuaiyelink/HalberdStrike): Pentest harness based on PentestGPT. ![misused](https://img.shields.io/badge/misused-b91c1c?style=flat)
 
 ### 🔎 Agentic Code Auditors
 
