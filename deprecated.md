@@ -9,6 +9,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/NeuZhou/clawguard?style=social) [**clawguard**](https://github.com/NeuZhou/clawguard) Firewall for AI agents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ExtendedUser/pasteguard?style=social) [**PasteGuard**](https://github.com/ExtendedUser/pasteguard): Client-side secret/PII scanner for text before pasting into AI chats
 - ![GitHub Repo stars](https://img.shields.io/github/stars/shleder/vetto?style=social) [**Vetto**](https://github.com/shleder/vetto): Daemon-less OS sandbox for AI coding agents with Landlock/seccomp and egress allowlists
+- ![GitHub Repo stars](https://img.shields.io/github/stars/AIPentest/CyberStrikeAI?style=social) [**CyberStrikeAI**](https://github.com/AIPentest/CyberStrikeAI): AI pentest workspace with agents, MCP tools, and attack-chain evidence. ![misused](https://img.shields.io/badge/misused-b91c1c?style=flat)
 
 ## Inactive
 
