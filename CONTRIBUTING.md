@@ -29,12 +29,18 @@ Choose by **primary function**, not marketing language:
 | MCP & Agent Scanners | Scans agents, MCP servers, or agentic workflows |
 | RAG Security | Targets RAG systems |
 | Prompt Injection | Attack / jailbreak tooling and datasets |
-| Autonomous Pentesting Frameworks | AI-driven pentest platforms |
+| Autonomous Pentest Agents | An LLM runs a pentest, red-team, bug-bounty, or recon engagement |
+| Agentic Code Auditors | An LLM audits source and tries to prove the finding |
+| Offensive Agent Skills | Skill packs or playbooks a coding agent loads for offensive work |
+| Offensive MCP Bridges | An MCP server that hands an existing security tool to an agent |
 | Defensive & Guardrail Tools | Detects or filters attacks (injection, PII, jailbreaks) |
 | Agent Authorization & Governance | Authorizes, approves, blocks, or audits agent **actions** |
 | Benchmarks | Repeatable evaluation harnesses |
-| Playground | Labs, CTFs, vulnerable apps |
+| Playground | Labs and vulnerable apps |
+| CTF Agents | Agents that solve CTF or security-lab challenges |
 | PoC & Study Resources | Research, studies, PoCs |
+
+Command-and-control platforms and general-purpose agents stay off this list. The Offsec Harness Index entry points at harnesses named in incident reports, including general agents used that way.
 
 When unsure, ask in an issue before opening a PR.
 
@@ -55,6 +61,10 @@ When unsure, ask in an issue before opening a PR.
 ```
 
 Do **not** invent a stars badge for a repo that does not exist. Badge `OWNER/REPO` and link must match.
+
+Optional labels go at the end of the line, after the description, so the name stays next to the stars badge. Do not repeat a label's meaning in the description.
+
+![misused](https://img.shields.io/badge/misused-b91c1c?style=flat) A vendor, CERT, or government report names the project in a real operation.
 
 ---
 
@@ -107,9 +117,13 @@ A GitHub Action comments on PRs that touch `README.md` / `emerging.md` with mech
 
 ## Scope
 
-On-topic: LLM, agent, MCP, RAG, or prompt-injection security (offensive or defensive tools, benchmarks, playgrounds, studies).
+On-topic: security work this list already keeps. That is LLM, agent, MCP, RAG, or prompt-injection security, and checks on the packages, skills, plugins, and tools an agent installs or calls. Offensive or defensive tools, benchmarks, playgrounds, and studies all count.
 
-Off-topic or usually declined: general AI demos with no security focus, pure marketing pages with no substance, broken/private repos.
+Decide by the job, using the list as the evidence. Before declining, find the closest entry in `README.md` or `emerging.md`. If that entry does the same kind of work, the submission is in scope. Put it in the section that matches its primary function.
+
+An MCP server, plugin, CLI, or hosted check can all belong. Shipping a security check over MCP is a normal form on this list.
+
+Off-topic or usually declined: general AI demos with no security focus, pure marketing pages with no substance, broken or private repos, and tools whose job matches nothing already on the list.
 
 Commercial products without a public repo may be accepted as link-only entries when they clearly fit a section; maintainers may hold them.
 

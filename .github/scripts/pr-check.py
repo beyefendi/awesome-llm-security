@@ -22,18 +22,29 @@ STAR_THRESHOLD = 50
 DESC_SOFT_LIMIT = 120
 DESC_HARD_LIMIT = 180
 
+# Labels may sit between the stars badge and the name (older lines) or at the
+# end of the line. End-of-line is the current format: the name stays next to
+# the stars badge, and the label is not part of the description.
+_LABEL = r"!\[[^\]]*\]\(https://img\.shields\.io/badge/[^)]+\)"
+_TRAILING_LABELS = rf"(?: (?:{_LABEL} ?)+)?"
+
 GITHUB_LINE = re.compile(
     r"^- !\[GitHub (?:Repo )?stars\]\(https://img\.shields\.io/github/stars/"
     r"(?P<badge_owner>[^/]+)/(?P<badge_repo>[^)?]+)"
     r"(?:\?[^)]*)?\) "
+    rf"(?:{_LABEL} )*"
     r"\[\*\*(?P<name>[^*]+)\*\*\]\(https://github\.com/"
     r"(?P<link_owner>[^/]+)/(?P<link_repo>[^)/]+)/?\)"
-    r"(?P<sep>[: ]+)\s*(?P<desc>.+)$"
+    r"(?P<sep>[: ]+)\s*(?P<desc>.+?)"
+    + _TRAILING_LABELS
+    + r"$"
 )
 
 LINK_ONLY_LINE = re.compile(
     r"^- \[\*\*(?P<name>[^*]+)\*\*\]\((?P<url>https?://[^)]+)\)"
-    r"(?P<sep>[: ]+)\s*(?P<desc>.+)$"
+    r"(?P<sep>[: ]+)\s*(?P<desc>.+?)"
+    + _TRAILING_LABELS
+    + r"$"
 )
 
 SECTION_HEADER = re.compile(r"^### ")
@@ -341,7 +352,8 @@ def render_report(entries: list[AddedEntry]) -> tuple[str, int, int]:
         "## List entry check",
         "",
         "Automated format / stars / link checks from [CONTRIBUTING.md](https://github.com/beyefendi/awesome-llm-security/blob/main/CONTRIBUTING.md). "
-        "Section fit and merge decisions are still maintainer-reviewed.",
+        "Section fit and merge decisions are still maintainer-reviewed. "
+        "Scope follows the list: the same kind of security work already in `README.md` or `emerging.md` is in scope, including when the tool is an MCP server or plugin. This check does not decide scope.",
         "",
     ]
     if not entries:
