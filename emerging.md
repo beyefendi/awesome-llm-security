@@ -33,6 +33,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/maxugc/crosscheck?style=social) [**crosscheck skillcheck**](https://github.com/maxugc/crosscheck): Scans an agent skill or MCP server for injection, exfiltration, and credential theft before install
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Frank-Masciopinto/ironheights?style=social) [**Ironheights**](https://github.com/Frank-Masciopinto/ironheights): Pre-install security scanner for OpenClaw/ClawHub agent skills (prompt injection, credential theft, tampering)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/strangertest-labs/stranger-test?style=social) [**stranger-test**](https://github.com/strangertest-labs/stranger-test): Two-user test for whether user B can reach user A's data on LangGraph agent servers, MCP gateways, and LLM caches
+- ![GitHub Repo stars](https://img.shields.io/github/stars/stepan4002/plumbcheck?style=social) [**PlumbCheck**](https://github.com/stepan4002/plumbcheck): Replays an agent's tool calls from fixtures and fails the run when it follows a prompt injection hidden in a tool result, calls a forbidden tool or skips a required approval
 
 ### 💣 Prompt Injection
 
