@@ -106,6 +106,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/mylessaulibio/stop-authority-kit?style=social) [**Stop Authority Kit**](https://github.com/mylessaulibio/stop-authority-kit): Checklist, stop owner card, and drill log for who can halt an AI agent and how quickly
 - ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/seisin?style=social) [**seisin**](https://github.com/carlostapiacl/seisin): Per-role folders and keys for several coding agents in one repo, enforced by an OS sandbox
 - ![GitHub Repo stars](https://img.shields.io/github/stars/z99wE/soloknuckle?style=social) [**Soloknuckle**](https://github.com/z99wE/soloknuckle): Local MCP server that blocks destructive agent commands and flags secrets in generated diffs
+- ![GitHub Repo stars](https://img.shields.io/github/stars/basartuncay/firebreak?style=social) [**Firebreak**](https://github.com/basartuncay/firebreak): MCP gateway that holds tool calls whose arguments came from untrusted tool output
 
 ---
 
