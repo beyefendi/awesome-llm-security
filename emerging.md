@@ -78,6 +78,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Syntriq-GmbH/tarn?style=social) [**Tarn**](https://github.com/Syntriq-GmbH/tarn): Detects personal data in German text before it reaches an LLM, with Presidio entity names
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zColdWater/vibeshield-claude-mod?style=social) [**vibeshield-mod**](https://github.com/zColdWater/vibeshield-claude-mod): Claude Code hooks that block client-bundle secret leaks and `.env` staging
 - ![GitHub Repo stars](https://img.shields.io/github/stars/argus-forge/grounded-screen?style=social) [**grounded-screen**](https://github.com/argus-forge/grounded-screen): Screen tool results for prompt injection before your agent reads them
+- ![GitHub Repo stars](https://img.shields.io/github/stars/agent-cop/cop?style=social) [**Cop**](https://github.com/agent-cop/cop): Relay that checks an agent's model calls, tool calls and tool results against hosted detection rules
 
 ### 🔐 Agent Authorization & Governance
 
