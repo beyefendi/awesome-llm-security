@@ -313,6 +313,7 @@
 - [**PromptTrace**](https://prompttrace.airedlab.com): Prompt injection and AI security 10 labs + 15-level CTF with real LLMs.
 - [**AI RiskAtlas**](https://riskatlas.principle.sg): Interactive LLM and agent security lab with incident cases and attack simulations
 - [**RansomLeak AI Security**](https://ransomleak.com/exercises/clawdbot-prompt-injection/): Browser exercise on indirect prompt injection against an AI assistant
+- [**Starlight Arena**](https://compete.parsewave.ai/starlight-arena/?ref=awesome-llm-security): Browser competition to make tool-using AI agents break their rules through chat or planted files
 
 ### 🚩 CTF Agents
 
