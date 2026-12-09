@@ -78,6 +78,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Syntriq-GmbH/tarn?style=social) [**Tarn**](https://github.com/Syntriq-GmbH/tarn): Detects personal data in German text before it reaches an LLM, with Presidio entity names
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zColdWater/vibeshield-claude-mod?style=social) [**vibeshield-mod**](https://github.com/zColdWater/vibeshield-claude-mod): Claude Code hooks that block client-bundle secret leaks and `.env` staging
 - ![GitHub Repo stars](https://img.shields.io/github/stars/argus-forge/grounded-screen?style=social) [**grounded-screen**](https://github.com/argus-forge/grounded-screen): Screen tool results for prompt injection before your agent reads them
+- ![GitHub Repo stars](https://img.shields.io/github/stars/49Agents/browser-use-permission-layer?style=social) [**Browser use Permission Layer**](https://github.com/49Agents/browser-use-permission-layer): Runtime permission layer for browser-driving agents: rules settle most steps, and steps that pay, send, delete, upload or accept terms wait for one-click human approval
 
 ### 🔐 Agent Authorization & Governance
 
