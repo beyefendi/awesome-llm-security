@@ -71,7 +71,7 @@ Optional labels go at the end of the line, after the description, so the name st
 ## Description rules (required)
 
 1. **Keep the description in one line. Do not overflow to the next line.**
-2. Keep it short — roughly **one sentence**, under ~120 characters of description text.
+1. Keep it short — roughly **one sentence**, under ~110 characters of description text.
 3. State **what it does**, not how many features, pricing, or compliance claims.
 4. No marketing fluff, emoji spam, or multi-clause press-release wording.
 
@@ -84,7 +84,7 @@ Optional labels go at the end of the line, after the description, so the name st
 ### Example (bad — do not do this)
 
 ```markdown
-- ![GitHub Repo stars](https://img.shields.io/github/stars/example/tool?style=social) [**Example Tool**](https://github.com/example/tool): An enterprise-grade, EU AI Act–ready firewall with 26 shields, tamper-evident audit trails, PII redaction, secret detection, unicode steganography checks, and a free tier so teams can prove what their AI saw and produced across OpenAI, Anthropic, and Gemini
+- ![GitHub Repo stars](https://img.shields.io/github/stars/example/tool?style=social) [**Example Tool**](https://github.com/example/tool): An enterprise-grade, EU AI Act–ready firewall with 16 shields, tamper-evident audit trails, PII redaction, secret detection, unicode steganography checks, and a free tier so teams can prove what their AI saw and produced across OpenAI, Anthropic, and Gemini
 ```
 
 Problems: wraps to multiple lines, too long, marketing language.
@@ -94,7 +94,7 @@ Problems: wraps to multiple lines, too long, marketing language.
 ## Placement rules
 
 1. **Star order** — within a section, insert by `stargazers_count` (highest first). Link-only entries (no badge) go after GitHub entries.
-2. **One entry per project** — do not duplicate across sections.
+1. **One entry per project** — do not duplicate across sections.
 3. **Live link** — repo/site must be public and reachable.
 4. **Not already listed** — search `README.md` and `emerging.md` first.
 
