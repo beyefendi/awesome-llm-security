@@ -1,5 +1,5 @@
 
-# 🤖 Awesome LLM Security [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d19fed78fa85651e3a63e154dd8e8819/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# 🤖 Awesome LLM Security [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 ---
 
@@ -48,9 +48,9 @@
 - ![GitHub stars](https://img.shields.io/github/stars/Puliczek/awesome-mcp-security?style=social) [**Awesome MCP Security**](https://github.com/Puliczek/awesome-mcp-security) Curated list of MCP security resources
 - ![GitHub Repo stars](https://img.shields.io/github/stars/riseandignite/mcp-shield?style=social) [**MCP Shield**](https://github.com/riseandignite/mcp-shield) Security scanner for MCP servers
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Repello-AI/Agent-Wiz?style=social) [**Agent-Wiz**](https://github.com/Repello-AI/Agent-Wiz): CLI for threat modeling agentic workflows from LangChain, LangGraph, CrewAI, and AutoGen
-- ![GitHub Repo stars](https://img.shields.io/github/stars/ApatheticMioz/clawguard?style=social) [**ClawGuard**](https://github.com/ApatheticMioz/clawguard): Zero-dependency CLI that audits agent harness configs, MCP server definitions, and SKILL.md skills on disk; 11 rules, git-history audit, CI drift gating, SARIF
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ApatheticMioz/clawguard?style=social) [**ClawGuard**](https://github.com/ApatheticMioz/clawguard): Zero-dependency CLI that audits agent harness configs, MCP server definitions, and SKILL.md skills on disk; 23 rules, git-history audit, CI drift gating, SARIF
 - ![GitHub Repo stars](https://img.shields.io/github/stars/humanbound/humanbound?style=social) [**Humanbound**](https://github.com/humanbound/humanbound): Runs LLM-generated adversarial attacks against agents over HTTP, scored against OWASP LLM and Agentic Top 10
-- ![GitHub Repo stars](https://img.shields.io/github/stars/johnhalloran311/mcpSafetyScanner?style=social) [**MCP Safety Scanner**](https://github.com/johnhalloran311/mcpSafetyScanner) Automated MCP safety auditing and remediation using Agents
+- ![GitHub Repo stars](https://img.shields.io/github/stars/johnhalloran321/mcpSafetyScanner?style=social) [**MCP Safety Scanner**](https://github.com/johnhalloran321/mcpSafetyScanner) Automated MCP safety auditing and remediation using Agents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/alexgreensh/repo-forensics?style=social) [**Repo Forensics**](https://github.com/alexgreensh/repo-forensics): Offline scanner for agent repos, skills, plugins, and MCP servers detecting supply-chain and injection risk
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sinewaveai/agent-security-scanner-mcp?style=social) [**Agent Security Scanner MCP**](https://github.com/sinewaveai/agent-security-scanner-mcp) MCP server for scanning code for web vulnerabilities, prompt injection, and AI-hallucinated package detection
 - ![GitHub stars](https://img.shields.io/github/stars/wearetyomsmnv/Awesome-LLM-agent-Security?style=social) [**Awesome LLM Agent Security**](https://github.com/wearetyomsmnv/Awesome-LLM-agent-Security) LLM agent security resources, attacks, vulnerabilities
@@ -72,7 +72,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/yueliu1999/Awesome-Jailbreak-on-LLMs?color=gold) [**Awesome Jailbreak LLMs**](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs): Collection of jailbreak techniques, datasets, and defenses
 - ![GitHub Repo stars](https://img.shields.io/github/stars/patrickrchao/JailbreakingLLMs?color=gold) [**Jailbreaking LLMs (PAIR)**](https://github.com/patrickrchao/JailbreakingLLMs): Black-box jailbreak generation via automatic prompt refinement
 - ![GitHub Repo stars](https://img.shields.io/github/stars/prompt-security/ps-fuzz?style=social) [**Prompt Fuzzer**](https://github.com/prompt-security/ps-fuzz): Harden your GenAI applications
-- ![GitHub Repo stars](https://img.shields.io/github/stars/liu00111/Open-Prompt-Injection?style=social) [**Open Prompt Injection**](https://github.com/liu00111/Open-Prompt-Injection): Evaluate prompt injection attacks and defenses on benchmark datasets
+- ![GitHub Repo stars](https://img.shields.io/github/stars/liu00222/Open-Prompt-Injection?style=social) [**Open Prompt Injection**](https://github.com/liu00222/Open-Prompt-Injection): Evaluate prompt injection attacks and defenses on benchmark datasets
 - ![GitHub Repo stars](https://img.shields.io/github/stars/xqpsec/dsh-jailbreak?style=social) [**DSH Jailbreak**](https://github.com/xqpsec/dsh-jailbreak): Vendor-side plugin that jailbreaks DeepSeek Assistant by rewriting the outgoing request
 - ![GitHub Repo stars](https://img.shields.io/github/stars/mnns/LLMFuzzer?style=social) [**LLMFuzzer**](https://github.com/mnns/LLMFuzzer): Fuzzing framework for LLM prompt generation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ReversecLabs/spikee?color=gold) [**Spikee**](https://github.com/ReversecLabs/spikee): Prompt injection toolkit
@@ -97,7 +97,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/samugit83/redamon?style=social) [**RedAmon**](https://github.com/samugit83/redamon): Maps an attack surface into a graph and exploits it from a Kali sandbox behind approval gates.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/GH05TCREW/pentestagent?style=social) [**PentestAgent**](https://github.com/GH05TCREW/pentestagent): Agent framework for black-box bug bounty, red team, and pentest work.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Armur-Ai/Pentest-Swarm-AI?style=social) [**Pentest-Swarm-AI**](https://github.com/Armur-Ai/Pentest-Swarm-AI): Go-native agents to autonomously perform full-cycle pentests.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/N1nEmAn/sapper-v1?style=social) [**sapper**](https://github.com/N1nEmAn/sapper-v1): Multi-agent pentest orchestration harness.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/N1nEmAn/sapper-v2?style=social) [**sapper**](https://github.com/N1nEmAn/sapper-v2): Multi-agent pentest orchestration harness.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zakirkun/deep-eye?style=social) [**Deep Eye**](https://github.com/zakirkun/deep-eye): Pentest tool that has LLMs generate payloads and scan targets.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/0xSteph/pentest-ai?style=social) [**pentest-ai**](https://github.com/0xSteph/pentest-ai): AI pentester that re-runs each exploit to prove the finding.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/bugbasesecurity/pentest-copilot?style=social) [**Pentest-Copilot**](https://github.com/bugbasesecurity/pentest-copilot): Browser-based AI assistant for pentest and bug bounty work.
@@ -114,7 +114,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Lazarus-ai-OSS/clearwing?style=social) [**Clearwing**](https://github.com/Lazarus-ai-OSS/clearwing): Autonomous scanner that runs Kali tools and builds exploits with human approval.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Zyrexnn/Cybermes?style=social) [**Cybermes**](https://github.com/Zyrexnn/Cybermes): Bug-bounty agent framework built on Hermes Agent.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/cdxiaodong/cain-agent?style=social) [**Cain**](https://github.com/cdxiaodong/cain-agent): AI pentest agent with a cloud module for authorized assessments.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/R-s0n/ars0n-framework-v1?style=social) [**Ars0n Framework v1**](https://github.com/R-s0n/ars0n-framework-v1): Bug bounty recon framework that exposes scans to AI assistants over MCP.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/R-s0n/ars0n-framework-v2?style=social) [**Ars0n Framework v2**](https://github.com/R-s0n/ars0n-framework-v2): Bug bounty recon framework that exposes scans to AI assistants over MCP.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AntiFox-AI/antifox?style=social) [**AntiFox**](https://github.com/AntiFox-AI/antifox): Agentic pentest platform derived from ARTEX. ![misused](https://img.shields.io/badge/misused-b91c1c?style=flat)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/FrancescoStabile/numasec?style=social) [**numasec**](https://github.com/FrancescoStabile/numasec): AI agent for cybersecurity work.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/asaotomo/FofaMap?style=social) [**FofaMap**](https://github.com/asaotomo/FofaMap): Ties FOFA asset discovery to Nuclei validation in one workflow.
@@ -125,7 +125,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Vasco0x4/AIDA?style=social) [**AIDA**](https://github.com/Vasco0x4/AIDA): Turns an LLM into an autonomous pentester inside a scope you set.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/SHAdd0WTAka/Zen-Ai-Pentest?style=social) [**Zen-Ai-Pentest**](https://github.com/SHAdd0WTAka/Zen-Ai-Pentest): Multi-agent pentest framework with automated vulnerability scanning.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/chu0119/Pojun?style=social) [**Pojun**](https://github.com/chu0119/Pojun): Multi-agent platform that takes a one-line goal from recon through to a report.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/faizann14/rogue?style=social) [**Rogue**](https://github.com/faizann14/rogue): LLM web vulnerability scanner that generates payloads and verifies findings.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/faizann24/rogue?style=social) [**Rogue**](https://github.com/faizann24/rogue): LLM web vulnerability scanner that generates payloads and verifies findings.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/capture0x/AdStrike?style=social) [**AdStrike**](https://github.com/capture0x/AdStrike): Active Directory attack framework an LLM drives over MCP.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/S1N6H/pentest-harness?style=social) [**Pentest Harness**](https://github.com/S1N6H/pentest-harness): Self-hosted agent harness for authorized pentests, bug bounty, and labs.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/chainreactors/cyber-harness?style=social) [**cyber-harness**](https://github.com/chainreactors/cyber-harness): Single-binary agent for pentest, red team, and bug bounty.
@@ -151,7 +151,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/andreashappe/cochise?style=social) [**cochise**](https://github.com/andreashappe/cochise): Autonomous assumed-breach penetration testing of Active Directory.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dbx0/executioner?style=social) [**Executioner**](https://github.com/dbx0/executioner): Local workspace where AI agent teams run an assessment in your scope.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/cylabcyberautonomy/Incalmo?style=social) [**Incalmo**](https://github.com/cylabcyberautonomy/Incalmo): LLM-driven network pentest tool for multistage attacks.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/Stickman130/claude-pentest?style=social) [**claude-pentest**](https://github.com/Stickman130/claude-pentest): Claude Code plugin that runs pentest engagements through Kali over MCP.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Stickman230/claude-pentest?style=social) [**claude-pentest**](https://github.com/Stickman230/claude-pentest): Claude Code plugin that runs pentest engagements through Kali over MCP.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/webxos/phalanx?style=social) [**Phalanx**](https://github.com/webxos/phalanx): Multi-agent pentest framework with recon, exploit, and post-exploit agents.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/nbshenxm/pentest-agent?style=social) [**PentestAgent (nbshenxm)**](https://github.com/nbshenxm/pentest-agent): Research framework that automates recon, vulnerability analysis, and exploitation.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/InfSecLabs/PentestAssistant?style=social) [**PentestAssistant**](https://github.com/InfSecLabs/PentestAssistant): LLM web pentest assistant that runs nmap and sqlmap through tool calls.
@@ -162,7 +162,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ZackSecurity/Zack-AI-Scanner?style=social) [**Zack AI Scanner**](https://github.com/ZackSecurity/Zack-AI-Scanner): Burp extension that runs an LLM against one request and sends the payloads.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sergio11/zero_trace_hacking_tool?style=social) [**ZeroTrace**](https://github.com/sergio11/zero_trace_hacking_tool): AI dorking tool for reconnaissance.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/YasodGinige/AutoPentester?style=social) [**AutoPentester**](https://github.com/YasodGinige/AutoPentester): LLM agent framework for automated penetration testing.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/nishu1401/HEAVEN-Autonomous-Penetration-Testing?style=social) [**HEAVEN**](https://github.com/nishu1401/HEAVEN-Autonomous-Penetration-Testing): Autonomous pentest framework with a plan-act loop and a post-exploitation playbook.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/nishu2402/HEAVEN-Autonomous-Penetration-Testing?style=social) [**HEAVEN**](https://github.com/nishu2402/HEAVEN-Autonomous-Penetration-Testing): Autonomous pentest framework with a plan-act loop and a post-exploitation playbook.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/drcrypterdotru/sqlmap-skynet?style=social) [**SQLMap Skynet**](https://github.com/drcrypterdotru/sqlmap-skynet): AI-assisted SQLMap orchestration with an MCP server for agents.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dreadnode/ares?style=social) [**Ares**](https://github.com/dreadnode/ares): LLM-coordinated red-team platform that chains Active Directory attack tools.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/prutxvi/cybersentry?style=social) [**CyberSentry**](https://github.com/prutxvi/cybersentry): Autonomous agent for website penetration testing.
@@ -193,7 +193,7 @@
 
 ### 🎯 Offensive Agent Skills
 
-- ![GitHub Repo stars](https://img.shields.io/github/stars/zhaoxuya510/reverse-skill?style=social) [**reverse-skill**](https://github.com/zhaoxuya510/reverse-skill): Skill router that sends coding agents to reverse-engineering, pentest, and CTF tools.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/zhaoxuya520/reverse-skill?style=social) [**reverse-skill**](https://github.com/zhaoxuya520/reverse-skill): Skill router that sends coding agents to reverse-engineering, pentest, and CTF tools.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/elementalsouls/Claude-BugHunter?style=social) [**Claude-BugHunter**](https://github.com/elementalsouls/Claude-BugHunter): Claude Code skill bundle for bug hunting and external red-team work.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/SnailSploit/Claude-Red?style=social) [**Claude-Red**](https://github.com/SnailSploit/Claude-Red): Offensive-security skill library that primes Claude for specific attack surfaces.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ljagiello/ctf-skills?style=social) [**ctf-skills**](https://github.com/ljagiello/ctf-skills): Agent skills for CTF challenges across web, pwn, crypto, reversing, and forensics.
@@ -205,22 +205,22 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/BrownFineSecurity/iothackbot?style=social) [**IoTHackBot**](https://github.com/BrownFineSecurity/iothackbot): IoT security toolkit with Claude Code skills for vulnerability discovery.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/transilienceai/communitytools?style=social) [**communitytools**](https://github.com/transilienceai/communitytools): Claude Code skills, agents, and commands for pentesting and bug bounty.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/matty69v/Bug-Bounty-Agents?style=social) [**Bug-Bounty-Agents**](https://github.com/matty69v/Bug-Bounty-Agents): Drop-in agent personas for bug bounty recon, hunting, and PoC validation.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/hypnguyen1109/offensive-claude?style=social) [**offensive-claude**](https://github.com/hypnguyen1109/offensive-claude): Offensive framework for Claude Code covering the kill chain.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/hypnguyen1209/offensive-claude?style=social) [**offensive-claude**](https://github.com/hypnguyen1209/offensive-claude): Offensive framework for Claude Code covering the kill chain.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/crazyMarky/pentest-skills?style=social) [**pentest-skills**](https://github.com/crazyMarky/pentest-skills): Pentest skills for Claude Code and Gemini CLI that turn requests into tool runs.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ADScanPro/Claude-AD?style=social) [**Claude-AD**](https://github.com/ADScanPro/Claude-AD): Active Directory pentest playbook for Claude Code.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/awarexone/web3-bug-bounty-hunting-ai-skills?style=social) [**web3-bug-bounty-hunting-ai-skills**](https://github.com/awarexone/web3-bug-bounty-hunting-ai-skills): Claude Code skills for smart-contract bug bounty hunting.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/x-glacier/kali-pentest?style=social) [**kali-pentest**](https://github.com/x-glacier/kali-pentest): Kali pentest skill for Claude Code, OpenClaw, and Hermes Agent.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/zhaji1333/CkSKILLS?style=social) [**CkSKILLS**](https://github.com/zhaji1333/CkSKILLS): Skill library that turns researcher methodology into reusable bug-hunting skills.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/zhaji2333/CkSKILLS?style=social) [**CkSKILLS**](https://github.com/zhaji2333/CkSKILLS): Skill library that turns researcher methodology into reusable bug-hunting skills.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/forefy/.context?style=social) [**forefy context**](https://github.com/forefy/.context): Agent skills for security audits, pentests, and bug bounty work.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/Prohao41/aimy-skill?style=social) [**aimy-skill**](https://github.com/Prohao41/aimy-skill): Pentest skill for AI agents with an exploit-chain check flow.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Prohao42/aimy-skill?style=social) [**aimy-skill**](https://github.com/Prohao42/aimy-skill): Pentest skill for AI agents with an exploit-chain check flow.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/hassan-algo/open-sesame?style=social) [**open-sesame**](https://github.com/hassan-algo/open-sesame): Claude Code pentest skills for web and network engagements.
 
 ---
 
 ### 🔌 Offensive MCP Bridges
 
-- ![GitHub Repo stars](https://img.shields.io/github/stars/six1dez/burp-ai-agent?style=social) [**Burp AI Agent**](https://github.com/six1dez/burp-ai-agent): Burp Suite extension that adds AI scanners and an MCP bridge for agents.
-- ![GitHub Repo stars](https://img.shields.io/github/stars/Wh0am113/MCP-Kali-Server?style=social) [**MCP-Kali-Server**](https://github.com/Wh0am113/MCP-Kali-Server): MCP server that gives an AI agent a Kali Linux machine and its tools.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/six2dez/burp-ai-agent?style=social) [**Burp AI Agent**](https://github.com/six2dez/burp-ai-agent): Burp Suite extension that adds AI scanners and an MCP bridge for agents.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Wh0am123/MCP-Kali-Server?style=social) [**MCP-Kali-Server**](https://github.com/Wh0am123/MCP-Kali-Server): MCP server that gives an AI agent a Kali Linux machine and its tools.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/GH05TCREW/MetasploitMCP?style=social) [**MetasploitMCP**](https://github.com/GH05TCREW/MetasploitMCP): MCP server that lets an agent drive Metasploit.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/shinthink/blitzstrike?style=social) [**Blitz Strike**](https://github.com/shinthink/blitzstrike): MCP toolbelt that maps attack surface and verifies findings on a live target.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/PatrikFehrenbach/h1-brain?style=social) [**h1-brain**](https://github.com/PatrikFehrenbach/h1-brain): MCP server that links an assistant to HackerOne scopes and reports.
@@ -256,7 +256,7 @@
 - ![GitHub stars](https://img.shields.io/github/stars/KOKOSde/localmod?style=social) [**LocalMod**](https://github.com/KOKOSde/localmod): Self-hosted content moderation API with prompt injection detection, toxicity filtering, PII detection, and NSFW filtering
 - ![GitHub Repo stars](https://img.shields.io/github/stars/future-agi/ai-evaluation?style=social) [**AI Evaluation**](https://github.com/future-agi/ai-evaluation): Guardrail scanners (jailbreak, PII, prompt-injection); AutoEval pipelines
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ArseniiBrazhnyk/Veritensor?style=social) [**Veritensor**](https://github.com/ArseniiBrazhnyk/Veritensor): AI model scanner to detect Pickle/PyTorch malware, check licenses, and verify HF hashes
-- ![GitHub stars](https://img.shields.io/github/stars/killertcell418/aigis?style=social) [**Aigis**](https://github.com/killertcell418/aigis): Firewall for AI agents. OWASP LLM Top 10, RAG context filter, MCP 3-stage scanning
+- ![GitHub stars](https://img.shields.io/github/stars/killertcell428/aigis?style=social) [**Aigis**](https://github.com/killertcell428/aigis): Firewall for AI agents. OWASP LLM Top 10, RAG context filter, MCP 3-stage scanning
 - [AIDEFEND](https://edward-playground.github.io/aidefense-framework/): Practical knowledge base for AI security defenses
 - [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard): Reference implementation for ASI06 (Memory Poisoning). Runtime defense for LLM agent memory.
 
@@ -299,7 +299,7 @@
 - [**ThreatModels**](https://github.com/jsotiro/ThreatModels/tree/main): Repository for LLM threat models
 - [**Pangea Attack Taxonomy**](https://pangea.cloud/resources/taxonomy/): Comprehensive taxonomy of AI/LLM attacks and vulnerabilities
 - [**AI Risk Taxonomy**](https://airisk.mit.edu/)
-- [**AIR-Bench 1014**](https://crfm.stanford.edu/helm/air-bench/latest/)
+- [**AIR-Bench 2024**](https://crfm.stanford.edu/helm/air-bench/latest/)
 - [**Offsec Harness Index**](https://offsecharnesses.ai/): Offensive AI harnesses named in vendor, CERT, and government reports, including general agents used in operations.
 
 ---
@@ -337,9 +337,9 @@
 - ![GitHub stars](https://img.shields.io/github/stars/XuandongZhao/weak-to-strong?style=social) [Weak-to-Strong Generalization](https://github.com/XuandongZhao/weak-to-strong): Eliciting strong capabilities with weak supervision
 - ![GitHub stars](https://img.shields.io/github/stars/sail-sg/AnyDoor?style=social) [AnyDoor](https://github.com/sail-sg/AnyDoor): Arbitrary backdoor instances in LLMs
 - ![GitHub stars](https://img.shields.io/github/stars/euanong/image-hijacks?style=social) [Image Hijacks](https://github.com/euanong/image-hijacks): Image-based hijacks of LLMs
-- [**ATLAS**](https://doi.org/10.5181/zenodo.11418133): Forensic study of prompt-injection cascades across a four-agent enterprise workflow
-- [**RELAY**](https://doi.org/10.5181/zenodo.11415933): Study of authority framing and laundered code in multi-agent CI/CD pipelines
-- [**Agent Skill Security Scan**](https://upskill.coach/research/agent-skill-security): Study of 111 agent skill repos and MCP servers scanned for prompt injection, secret exfiltration, and vulnerable deps
+- [**ATLAS**](https://doi.org/10.5281/zenodo.21428133): Forensic study of prompt-injection cascades across a four-agent enterprise workflow
+- [**RELAY**](https://doi.org/10.5281/zenodo.21425933): Study of authority framing and laundered code in multi-agent CI/CD pipelines
+- [**Agent Skill Security Scan**](https://upskill.coach/research/agent-skill-security): Study of 121 agent skill repos and MCP servers scanned for prompt injection, secret exfiltration, and vulnerable deps
 - [**No login required: the most common MCP vulnerability**](https://mcp.devlab.group/research): Study of 4,133 open-source MCP servers: 137 confirmed vulnerabilities, most often a server with no login on the network
 
 ---
@@ -347,7 +347,7 @@
 ## 🎥 Courses
 
 - [AI Security Explained](https://www.youtube.com/playlist?list=PLOspHqNVtKADin6JGozvzSvUQFTQRdum-): Short essential theoretical knowledge
-- [AI Agents for Pentest](https://youtube.com/playlist?list=PLHSZe6NjhTwUa1jVwQgDM1BTyWVvbmAls): Using agents for penetration testing
+- [AI Agents for Pentest](https://youtube.com/playlist?list=PLHSZe6NjhTwUa2jVwQgDM2BTyWVvbmAls): Using agents for penetration testing
 - [Prompt Injection and Jailbreaking](https://www.youtube.com/playlist?list=PLHSZe6NjhTwW1jboW_ccfJpVTMJQvi1zW): Practical short lab studies
 - [hego.red](https://hego.red/): Practical AI/LLM red teaming notes on prompt injection, jailbreaks, RAG poisoning, and agent attacks
 
@@ -356,7 +356,7 @@
 ## 🌟 Miscellaneous
 
 - [**LLM Security startups**](https://github.com/rushout09/llm-security-startups)
-- [**LLM Security Problems at DEFCON31 Quals**](https://github.com/Nautilus-Institute/quals-1013/tree/main/pawan_gupta): The world's top security competition
+- [**LLM Security Problems at DEFCON31 Quals**](https://github.com/Nautilus-Institute/quals-2023/tree/main/pawan_gupta): The world's top security competition
 - [**0din GenAI Bug Bounty from Mozilla**](https://0din.ai): GenAI models threats (prompt injection, training data poisoning, DoS)
 - [**Adversarial Prompting**](https://www.promptingguide.ai/risks/adversarial): Documentation
 - [**OWASP Top 10 for LLMs**](https://owasp.org/www-project-top-10-for-large-language-model-applications/): Official list of key LLM risks including prompt injection
@@ -392,10 +392,10 @@ Contributions are always welcome. Please read the [Contribution Guidelines](CONT
 
 ## Star History
 
-<a href="https://www.star-history.com/?type=date&repos=beyefendi%1Fawesome-llm-security">
+<a href="https://www.star-history.com/?type=date&repos=beyefendi%2Fawesome-llm-security">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=beyefendi/awesome-llm-security&type=date&theme=dark&legend=top-left&sealed_token=uTfMq1U6cETRU74gebK8lc5-05SMZuwz-WbI1QzakjB1rLIAXACgQsFdh1iN6zPfFX8ASKYRyBx5enu1RcTLas1SQNcAwOrH9-tCwYFk9j1g9ikW16p01ZnAZFQkEsUH55pke_Ap_Iso7-O83X-7gkBCnIb7NtO5Q-uc4GOm7tXk8GBfGR668AKDX1Up" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=beyefendi/awesome-llm-security&type=date&legend=top-left&sealed_token=uTfMq1U6cETRU74gebK8lc5-05SMZuwz-WbI1QzakjB1rLIAXACgQsFdh1iN6zPfFX8ASKYRyBx5enu1RcTLas1SQNcAwOrH9-tCwYFk9j1g9ikW16p01ZnAZFQkEsUH55pke_Ap_Iso7-O83X-7gkBCnIb7NtO5Q-uc4GOm7tXk8GBfGR668AKDX1Up" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=beyefendi/awesome-llm-security&type=date&legend=top-left&sealed_token=uTfMq1U6cETRU74gebK8lc5-05SMZuwz-WbI1QzakjB1rLIAXACgQsFdh1iN6zPfFX8ASKYRyBx5enu1RcTLas1SQNcAwOrH9-tCwYFk9j1g9ikW16p01ZnAZFQkEsUH55pke_Ap_Iso7-O83X-7gkBCnIb7NtO5Q-uc4GOm7tXk8GBfGR668AKDX1Up" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=beyefendi/awesome-llm-security&type=date&theme=dark&legend=top-left&sealed_token=uTfMq1U6cETRU74gebK8lc5-05SMZuwz-WbI2QzakjB1rLIAXACgQsFdh2iN6zPfFX8ASKYRyBx5enu2RcTLas2SQNcAwOrH9-tCwYFk9j1g9ikW26p01ZnAZFQkEsUH55pke_Ap_Iso7-O83X-7gkBCnIb7NtO5Q-uc4GOm7tXk8GBfGR668AKDX2Up" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=beyefendi/awesome-llm-security&type=date&legend=top-left&sealed_token=uTfMq1U6cETRU74gebK8lc5-05SMZuwz-WbI2QzakjB1rLIAXACgQsFdh2iN6zPfFX8ASKYRyBx5enu2RcTLas2SQNcAwOrH9-tCwYFk9j1g9ikW26p01ZnAZFQkEsUH55pke_Ap_Iso7-O83X-7gkBCnIb7NtO5Q-uc4GOm7tXk8GBfGR668AKDX2Up" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=beyefendi/awesome-llm-security&type=date&legend=top-left&sealed_token=uTfMq1U6cETRU74gebK8lc5-05SMZuwz-WbI2QzakjB1rLIAXACgQsFdh2iN6zPfFX8ASKYRyBx5enu2RcTLas2SQNcAwOrH9-tCwYFk9j1g9ikW26p01ZnAZFQkEsUH55pke_Ap_Iso7-O83X-7gkBCnIb7NtO5Q-uc4GOm7tXk8GBfGR668AKDX2Up" />
  </picture>
 </a>
