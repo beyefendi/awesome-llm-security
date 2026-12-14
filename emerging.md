@@ -26,6 +26,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/yagobski/agentleak?style=social) [**AgentLeak**](https://github.com/yagobski/agentleak): Local privacy-leakage testing for AI-agent execution traces
 - ![GitHub Repo stars](https://img.shields.io/github/stars/calbebop/batesian?style=social) [**Batesian**](https://github.com/calbebop/batesian): CLI that probes deployed A2A and MCP servers for authorization, isolation, and protocol misconfigurations
 - ![GitHub Repo stars](https://img.shields.io/github/stars/razashariff/mcps-audit?style=social) [**MCPs-audit**](https://github.com/razashariff/mcps-audit) OWASP Security Scanner for MCP Servers
+- ![GitHub Repo stars](https://img.shields.io/github/stars/HailBytes/mcp-security-scanner?style=social) [**HailBytes MCP Security Scanner**](https://github.com/HailBytes/mcp-security-scanner): Scans MCP server configs for overprivileged tools, missing auth, prompt injection, and insecure transport
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Aveerayy/agent-guard?style=social) [**Agent Guard**](https://github.com/Aveerayy/agent-guard) Runtime governance firewall for AI agents, policy enforcement, MCP tool scanning
 - ![GitHub Repo stars](https://img.shields.io/github/stars/DSHCorrectover/correctover-scan?style=social) [**correctover-scan**](https://github.com/DSHCorrectover/correctover-scan): CLI that scans MCP client config files for credential exposure, SSRF, and missing auth
 - ![GitHub Repo stars](https://img.shields.io/github/stars/MAUROCERON/ai-agent-security-mini-audit?style=social) [**AI Agent Risk Self-Check**](https://github.com/MAUROCERON/ai-agent-security-mini-audit): Browser self-check for AI-agent workflow risks (OWASP/NIST mapping)
@@ -33,6 +34,9 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/maxugc/crosscheck?style=social) [**crosscheck skillcheck**](https://github.com/maxugc/crosscheck): Scans an agent skill or MCP server for injection, exfiltration, and credential theft before install
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Frank-Masciopinto/ironheights?style=social) [**Ironheights**](https://github.com/Frank-Masciopinto/ironheights): Pre-install security scanner for OpenClaw/ClawHub agent skills (prompt injection, credential theft, tampering)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/strangertest-labs/stranger-test?style=social) [**stranger-test**](https://github.com/strangertest-labs/stranger-test): Two-user test for whether user B can reach user A's data on LangGraph agent servers, MCP gateways, and LLM caches
+- ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/skill-xray?style=social) [**skill-xray**](https://github.com/yashgupta-11/skill-xray): Pre-install scanner for agent skills, MCP servers and configs, and Claude Code or Codex plugins, with version diffs
+- ![GitHub Repo stars](https://img.shields.io/github/stars/juw12/goalie?style=social) [**Goalie**](https://github.com/juw12/goalie): Scans agent skills and MCP configs for hidden, disguised and poisoned instructions before they load
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ApatheticMioz/clawguard?style=social) [**ClawGuard**](https://github.com/ApatheticMioz/clawguard): Audits agent harness configs, MCP server definitions, and skill files on disk
 
 ### 💣 Prompt Injection
 
@@ -78,6 +82,9 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Syntriq-GmbH/tarn?style=social) [**Tarn**](https://github.com/Syntriq-GmbH/tarn): Detects personal data in German text before it reaches an LLM, with Presidio entity names
 - ![GitHub Repo stars](https://img.shields.io/github/stars/zColdWater/vibeshield-claude-mod?style=social) [**vibeshield-mod**](https://github.com/zColdWater/vibeshield-claude-mod): Claude Code hooks that block client-bundle secret leaks and `.env` staging
 - ![GitHub Repo stars](https://img.shields.io/github/stars/argus-forge/grounded-screen?style=social) [**grounded-screen**](https://github.com/argus-forge/grounded-screen): Screen tool results for prompt injection before your agent reads them
+- ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/keyless-agent?style=social) [**keyless-agent**](https://github.com/yashgupta-11/keyless-agent): Gives coding agents placeholder API keys swapped in by a local proxy, and removes keys leaked into agent files
+- ![GitHub Repo stars](https://img.shields.io/github/stars/xgbtxy/open-agentic-guard?style=social) [**Open Agentic Guard**](https://github.com/xgbtxy/open-agentic-guard): Checks agent inputs for prompt injection, bidirectional Trojan Source, and hidden Unicode tags
+- ![GitHub Repo stars](https://img.shields.io/github/stars/agent-cop/cop?style=social) [**Cop**](https://github.com/agent-cop/cop): Relay that checks an agent's model calls, tool calls and tool results against hosted detection rules
 
 ### 🔐 Agent Authorization & Governance
 
@@ -95,17 +102,22 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dortort/claude-plugins?style=social) [**TaintGuard**](https://github.com/dortort/claude-plugins): Claude Code mod that refuses risky tool calls after untrusted or sensitive input enters the session
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dortort/agent-bound?style=social) [**agent-bound**](https://github.com/dortort/agent-bound): Declarative permission manifests and runtime least-privilege enforcement for MCP servers
 - ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/tartaros?style=social) [**TartarOS**](https://github.com/carlostapiacl/tartaros): Local OS sandbox for coding agents: secrets out of reach, egress allowlist, git hooks read-only
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Marouane2005/AgentTaint?style=social) [**AgentTaint**](https://github.com/Marouane2005/AgentTaint): MCP proxy that allows, confirms or blocks tool calls based on where their arguments came from
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ProjectMorrow/cordon?style=social) [**cordon**](https://github.com/ProjectMorrow/cordon): Policy layer for coding agents that enforces file, network and secret limits outside the agent, and records every exit
 - ![GitHub Repo stars](https://img.shields.io/github/stars/BGMLAI/gate.cat?style=social) [**gate.cat**](https://github.com/BGMLAI/gate.cat): Deterministic action veto blocking destructive coding-agent commands before execution
 - ![GitHub Repo stars](https://img.shields.io/github/stars/raintree-technology/policystrata?style=social) [**PolicyStrata**](https://github.com/raintree-technology/policystrata): Deterministic policy regression testing and runtime decision gates for LLM data agents
 - ![GitHub stars](https://img.shields.io/github/stars/MrLightful/scopra?style=social) [**Scopra**](https://github.com/MrLightful/scopra): Business-rule policy SDK for evaluating agent input and output before actions run
 - ![GitHub Repo stars](https://img.shields.io/github/stars/hamidmatiny/aegis?style=social) [**AEGIS**](https://github.com/hamidmatiny/aegis): LLM gateway with agent-gate tool permissioning and Ed25519 audit trails
 - ![GitHub Repo stars](https://img.shields.io/github/stars/100monkeys-ai/aegis-orchestrator?style=social) [**AEGIS by 100monkeys.ai**](https://github.com/100monkeys-ai/aegis-orchestrator): Self-hosted agent orchestrator enforcing per-agent network and filesystem policy in isolated runtimes
 - ![GitHub Repo stars](https://img.shields.io/github/stars/osimmoapies/sipar?style=social) [**Sipar**](https://github.com/osimmoapies/sipar): Agent language whose runtime blocks model-derived data from reaching shell commands, file writes or network requests
+- ![GitHub Repo stars](https://img.shields.io/github/stars/49Agents/browser-use-permission-layer?style=social) [**Browser use Permission Layer**](https://github.com/49Agents/browser-use-permission-layer): Asks before a browser agent pays, sends, deletes, uploads, or accepts terms
+- ![GitHub Repo stars](https://img.shields.io/github/stars/basartuncay/firebreak?style=social) [**Firebreak**](https://github.com/basartuncay/firebreak): MCP gateway that holds tool calls whose arguments came from untrusted tool output
 - ![GitHub Repo stars](https://img.shields.io/github/stars/kaygaaf/tattlr?style=social) [**tattlr**](https://github.com/kaygaaf/tattlr): Reads local coding-agent logs and can hook those agents to block risky tool calls
 - ![GitHub Repo stars](https://img.shields.io/github/stars/auditailhq/auditail?style=social) [**Auditail**](https://github.com/auditailhq/auditail): Policy checks for agent tool calls: spending limits, human approval, kill switch and tamper-evident audit log
 - ![GitHub Repo stars](https://img.shields.io/github/stars/mylessaulibio/stop-authority-kit?style=social) [**Stop Authority Kit**](https://github.com/mylessaulibio/stop-authority-kit): Checklist, stop owner card, and drill log for who can halt an AI agent and how quickly
 - ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/seisin?style=social) [**seisin**](https://github.com/carlostapiacl/seisin): Per-role folders and keys for several coding agents in one repo, enforced by an OS sandbox
 - ![GitHub Repo stars](https://img.shields.io/github/stars/z99wE/soloknuckle?style=social) [**Soloknuckle**](https://github.com/z99wE/soloknuckle): Local MCP server that blocks destructive agent commands and flags secrets in generated diffs
+- ![GitHub Repo stars](https://img.shields.io/github/stars/rxlee123/mcp-guard-core?style=social) [**MCP Guard Core**](https://github.com/rxlee123/mcp-guard-core): Checks MCP tool names against an allowlist and restricts file reads to a configured directory
 
 ---
 

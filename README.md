@@ -258,6 +258,7 @@
 - ![GitHub stars](https://img.shields.io/github/stars/killertcell428/aigis?style=social) [**Aigis**](https://github.com/killertcell428/aigis): Firewall for AI agents. OWASP LLM Top 10, RAG context filter, MCP 3-stage scanning
 - [AIDEFEND](https://edward-playground.github.io/aidefense-framework/): Practical knowledge base for AI security defenses
 - [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard): Reference implementation for ASI06 (Memory Poisoning). Runtime defense for LLM agent memory.
+- [**Inola Cordon**](https://inola.ai/docs/models/cordon/): Indirect prompt injection detector for documents, web pages, emails and tool outputs before they reach LLMs or agents
 
 ---
 
@@ -278,6 +279,7 @@
 - [**MAQPNA**](https://maqpna.com/): Self-hosted agent runtime: sandboxed sessions, default-deny tool policy, human approvals and a hash-chained audit log
 - [**kosa8**](https://kosa8.com): MicroVM sandboxes for AI agents: egress allow-list, keys outside the sandbox, human approvals, and a signed audit log
 - [**Vidai Control Room**](https://vidaicontrol.com/platform/): AI gateway in your own network enforcing budgets, PII masking and model rules per team, agent or key
+- [**AgentKeyRoute**](https://agentkeyroute.com): AI gateway for coding agents and apps: per-key policy, PII/PHI redaction, sensitivity-based routing and audit log
 
 ---
 
@@ -340,6 +342,7 @@
 - [**RELAY**](https://doi.org/10.5281/zenodo.21425933): Study of authority framing and laundered code in multi-agent CI/CD pipelines
 - [**Agent Skill Security Scan**](https://upskill.coach/research/agent-skill-security): Study of 121 agent skill repos and MCP servers scanned for prompt injection, secret exfiltration, and vulnerable deps
 - [**No login required: the most common MCP vulnerability**](https://mcp.devlab.group/research): Study of 4,133 open-source MCP servers: 137 confirmed vulnerabilities, most often a server with no login on the network
+- [**Why Proxy-Variable Agent Sandboxes Fail**](https://webofmike.com/agent-egress-control-bypasses/): Lab reproducing four agent egress bypasses against a proxy-variable policy, and the CONNECT-time check that stops them
 
 ---
 
