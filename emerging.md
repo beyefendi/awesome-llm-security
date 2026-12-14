@@ -81,6 +81,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 ### 🔐 Agent Authorization & Governance
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ProjectMorrow/cordon?style=social) [**cordon**](https://github.com/ProjectMorrow/cordon): Policy layer for coding agents that enforces file, network and secret limits outside the agent, and records every exit
 - ![GitHub Repo stars](https://img.shields.io/github/stars/agentguard-ai/tealtiger?style=social) [**TealTiger**](https://github.com/agentguard-ai/tealtiger): Deterministic runtime governance for AI agents with tool allowlisting and SARIF audit evidence
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dooly6276/claude-bulkhead?style=social) [**claude-bulkhead**](https://github.com/dooly6276/claude-bulkhead): PreToolUse hooks that block destructive agent shell commands and name the safe command
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ProvablyAI/sourcerykit?style=social) [**SourceryKit**](https://github.com/ProvablyAI/sourcerykit): Verifies agent HTTP/MCP calls against a trusted source with ZK proofs and allow-list blocking
