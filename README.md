@@ -278,6 +278,7 @@
 - [**MAQPNA**](https://maqpna.com/): Self-hosted agent runtime: sandboxed sessions, default-deny tool policy, human approvals and a hash-chained audit log
 - [**kosa8**](https://kosa8.com): MicroVM sandboxes for AI agents: egress allow-list, keys outside the sandbox, human approvals, and a signed audit log
 - [**Vidai Control Room**](https://vidaicontrol.com/platform/): AI gateway in your own network enforcing budgets, PII masking and model rules per team, agent or key
+- ![GitHub Repo stars](https://img.shields.io/github/stars/jeremy665/au-app-adm-checker?style=social) [**au-app-adm-checker**](https://github.com/jeremy665/au-app-adm-checker): Zero-dependency MIT CLI and ES module for Australian Privacy Act 1988 APP 1.7-1.9 Automated Decision-Making (ADM) governance checks, OAIC disclosure clause drafting, and CSV audit registers
 
 ---
 
