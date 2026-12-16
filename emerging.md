@@ -42,6 +42,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/controllability/jailbreak-evaluation?style=social) [**Jailbreak Evaluation**](https://github.com/controllability/jailbreak-evaluation): Python package for language model jailbreak evaluation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ventrova/sentinel-scan-cli?style=social) [**Sentinel Scan CLI**](https://github.com/Ventrova/sentinel-scan-cli): Free CLI running a 15-attack prompt-injection suite against your own LLM endpoint
+- ![GitHub Repo stars](https://img.shields.io/github/stars/swarmproof/costbomb?style=social) [**costbomb**](https://github.com/swarmproof/costbomb): CLI stress-tester for AI agent spend limits, runaway retry loops, and denial-of-wallet failure modes
 
 ### 🗡️ Autonomous Pentest Agents
 
@@ -155,5 +156,6 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub stars](https://img.shields.io/github/stars/UCF-ML-Research/TrojText?style=social) [TrojText](https://github.com/UCF-ML-Research/TrojText): Trojan attacks on text classifiers
 - ![GitHub stars](https://img.shields.io/github/stars/clearloveclearlove/BadActs?style=social) [BadActs](https://github.com/clearloveclearlove/BadActs): Backdoor attacks via activation steering
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Continuum-AI-Corp/Orca-AI-Incident-Archive?style=social) [**Orca AI Incident Archive**](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive): Sourced database of real-world AI agent security incidents, flagging confirmed harm and AI involvement
+- ![GitHub Repo stars](https://img.shields.io/github/stars/swarmproof/agent-postmortems?style=social) [**agent-postmortems**](https://github.com/swarmproof/agent-postmortems): Public CC0 registry of AI agent failure reports distinguishing realized production incidents from demonstrated hazards
 - ![GitHub stars](https://img.shields.io/github/stars/naimul011/backdoor_attacks_on_fine-tuned_llama?style=social) [Backdoor Attacks on Fine-tuned LLaMA](https://github.com/naimul011/backdoor_attacks_on_fine-tuned_llama): Backdoor attacks on fine-tuned LLaMA
 - ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/denial-detours?style=social) [**denial-detours**](https://github.com/carlostapiacl/denial-detours): Study of what coding agents do after the sandbox denies a write to another role's file
