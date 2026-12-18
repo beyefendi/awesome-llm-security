@@ -42,6 +42,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/controllability/jailbreak-evaluation?style=social) [**Jailbreak Evaluation**](https://github.com/controllability/jailbreak-evaluation): Python package for language model jailbreak evaluation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ventrova/sentinel-scan-cli?style=social) [**Sentinel Scan CLI**](https://github.com/Ventrova/sentinel-scan-cli): Free CLI running a 15-attack prompt-injection suite against your own LLM endpoint
+- ![GitHub Repo stars](https://img.shields.io/github/stars/cyberchecklists/prompt-injection-test-payloads?style=social) [**Prompt Injection Test Payloads**](https://github.com/cyberchecklists/prompt-injection-test-payloads): 60 canary-based injection test cases mapped to OWASP LLM 2026, with a runner
 
 ### 🗡️ Autonomous Pentest Agents
 
@@ -139,6 +140,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ReversecLabs/llm-vulnerable-recruitment-app?style=social) [**LLM CV Screener**](https://github.com/ReversecLabs/llm-vulnerable-recruitment-app)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/RishabhPande/memory-poison-lab?style=social) [**Memory Poisoning Lab**](https://github.com/RishabhPande/memory-poison-lab): Synthetic memory-poisoning lab with scripted agents, origin-aware defenses and bounded repair
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Excession-Labs/prompt-injection-lab?style=social) [**Indirect prompt injection lab**](https://github.com/Excession-Labs/prompt-injection-lab): Mock support-agent lab for measuring indirect prompt injection and defenses
+- ![GitHub Repo stars](https://img.shields.io/github/stars/cyberchecklists/vulnerable-llm-lab?style=social) [**Vulnerable LLM Lab**](https://github.com/cyberchecklists/vulnerable-llm-lab): Local vulnerable AI helpdesk with 10 challenges, one per OWASP LLM Top 10 2026 risk
 
 ### 🚩 CTF Agents
 
