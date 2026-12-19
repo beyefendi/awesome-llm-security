@@ -121,6 +121,8 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 ---
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/UzJu/Axivow?style=social) [**Axivow**](https://github.com/UzJu/Axivow): Self-hosted AIDR platform with native agent hooks for runtime policy, AI BOM, skill/MCP risk review, optional LLM gateway DLP, and audit
+
 ## 🕵️ Benchmarks
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/hermes-labs-ai/hermes-jailbench?style=social) [**hermes-jailbench**](https://github.com/hermes-labs-ai/hermes-jailbench): Known-pattern jailbreak regression benchmark for LLM endpoints with deterministic scoring
