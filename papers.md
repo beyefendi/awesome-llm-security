@@ -70,6 +70,7 @@
 - "PARDEN, Can You Repeat That? Defending against Jailbreaks via Repetition", 2024-05, ICML 24, [[paper]](https://www.themoonlight.io/paper/share/bb878c6e-411f-4af5-8883-5c5330007488) [[repo]](https://github.com/Ed-Zh/PARDEN)
 - “Adversarial Tuning: Defending Against Jailbreak Attacks for LLMs”, 2024-06, [[paper]](https://www.themoonlight.io/paper/share/d7a0cdb8-dd4d-47f7-83e7-ece62e0f42a0)
 - "Improving Alignment and Robustness with Circuit Breakers", 2024-06, NeurIPS 24, [[paper]](https://www.themoonlight.io/paper/share/3d4b1d35-3e81-4a66-b48a-775896ce708a), [[repo]](https://github.com/GraySwanAI/circuit-breakers)
+- "Fail-Closed Authorization for Tool-Using AI Agents: A Capability Contract and Case Study", 2026-11, [[paper]](https://doi.org/10.5281/zenodo.24075886) [[repo]](https://github.com/justrunme/agent-security-contract) [[site]](https://justrunme.com/research/fail-closed-authorization-ai-agents/)
 
 ### Platform Security
 
