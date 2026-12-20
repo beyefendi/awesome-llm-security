@@ -261,6 +261,7 @@
 - [**Inola Cordon**](https://inola.ai/docs/models/cordon/): Indirect prompt injection detector for documents, web pages, emails and tool outputs before they reach LLMs or agents
 
 ---
+- [**PromptGuardLocal**](https://github.com/gwaydust/promptguardlocal-cli): Zero-dependency offline CLI & browser AI X-Ray ([promptguardlocal.waisway.com](https://promptguardlocal.waisway.com)) for detecting hidden white-on-white PDF prompts, Word `<w:vanish/>` XML, Base64 payloads, and `U+E0000` Unicode Tag smuggling with 0 KB uploaded and SARIF 2.1.0 CI output
 
 ### 🔐 Agent Authorization & Governance
 
