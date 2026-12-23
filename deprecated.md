@@ -125,3 +125,22 @@ Older than 24 months, arXiv-only, or from a venue outside the list. Kept for ref
 - "Formalizing and Benchmarking Prompt Injection Attacks and Defenses", 2024-08, USENIX Security 24, [[paper]](https://www.themoonlight.io/paper/share/cd17769a-b23f-4be0-8078-938f9d4fd827), [[repo]](https://github.com/liu00222/Open-Prompt-Injection)
 - "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents", 2024-10, [[paper]](https://www.themoonlight.io/paper/share/7ab99274-2085-4b67-8941-c5a9f8310ebb)
 - "CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities", 2025-03, ICML 25, [[paper]](https://arxiv.org/abs/2503.17332)
+
+### LLM honeypots & deception
+
+- "DecoyPot: A Large Language Model-Driven Web API Honeypot for Realistic Attacker Engagement", 2025, Computers & Security, [[paper]](https://doi.org/10.1016/j.cose.2025.104458)
+- "HoneyLLM: Enabling Shell Honeypots with Large Language Models", 2024, IEEE CNS 24, [[paper]](https://mcn.cse.psu.edu/paper/guan-chongqi/cns24-chongqi.pdf)
+- "HoneyLLM: A Large Language Model-Powered Medium-Interaction Honeypot", 2024, [[paper]](https://link.springer.com/chapter/10.1007/978-981-97-8801-9_13)
+- "A Modular Generative Honeypot Shell", 2024, [[paper]](https://ieeexplore.ieee.org/abstract/document/10679411)
+- "HoneyGPT: Breaking the Trilemma in Terminal Honeypots with Large Language Model", 2024-06, [[paper]](https://arxiv.org/abs/2406.01882)
+- "Honeypot and Generative AI", 2024, MSc thesis (Politecnico di Torino), [[paper]](https://webthesis.biblio.polito.it/secure/33140/1/tesi.pdf)
+- "LLM in the Shell: Generative Honeypots", 2023-09, [[paper]](https://arxiv.org/abs/2309.00155)
+
+### LLM for security (surveys, benchmarks, datasets)
+
+- "Mapping AI Benchmark Data to Quantitative Risk Estimates Through Expert Elicitation", 2025-03, [[paper]](https://arxiv.org/abs/2503.04299)
+- "Primus: A Pioneering Collection of Open-Source Datasets for Cybersecurity LLM Training", 2025-02, [[paper]](https://arxiv.org/abs/2502.11191)
+- "When LLMs Meet Cybersecurity: A Systematic Literature Review", 2024-05, [[paper]](https://arxiv.org/abs/2405.03644)
+- "Large Language Models in Cybersecurity: State-of-the-Art", 2024-02, [[paper]](https://arxiv.org/abs/2402.00891)
+- "CyberMetric: A Benchmark Dataset based on Retrieval-Augmented Generation for Evaluating LLMs in Cybersecurity Knowledge", 2024-02, [[paper]](https://arxiv.org/abs/2402.07688)
+- "SecEval: A Comprehensive Benchmark for Evaluating Cybersecurity Knowledge of Foundation Models", 2023, [[site]](https://xuanwuai.github.io/SecEval/)

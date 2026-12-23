@@ -110,3 +110,10 @@ Peer-reviewed papers from the last 24 months at the venues in [CONTRIBUTING.md](
 - [OWASP Vulnerable LLM Applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Vulnerable-LLM-Applications): train yourself
 - [DeepSeek Failed Over Half of the Jailbreak Tests by Qualys TotalAI](https://blog.qualys.com/vulnerabilities-threat-research/2025/01/31/deepseek-failed-over-half-of-the-jailbreak-tests-by-qualys-totalai)
 - [Cyberattacks by AI agents are coming](https://www.technologyreview.com/2025/04/04/1114228/cyberattacks-by-ai-agents-are-coming/)
+- [Research finds 12,000 'Live' API Keys and Passwords in DeepSeek's Training Data](https://trufflesecurity.com/blog/research-finds-12-000-live-api-keys-and-passwords-in-deepseek-s-training-data)
+- [Balancing Security and Usability of Large Language Models: An LLM Benchmarking Framework](https://www.netspi.com/blog/executive-blog/ai-ml-pentesting/balancing-security-and-usability-of-large-language-models-benchmarking-framework/)
+- [AI-powered Honeypots (AI Sweden)](https://www.ai.se/en/project/ai-powered-honeypots)
+- [AI-based Cyber Threat Detection and Honeypots (University of Toronto)](https://research.utoronto.ca/technology-opportunities/db/ai-based-cyber-threat-detection-and-honeypots)
+- [AI-Powered Honeypots: Enhancing Deception Technologies for Cyber Defense](https://www.researchgate.net/publication/390113901_AI-Powered_Honeypots_Enhancing_Deception_Technologies_for_Cyber_Defense)
+- [AI-powered Honeypots: The Future of Cyber Threat Detection](https://treacletech.com/ai-powered-honeypots-the-future-of-cyber-threat-detection/)
+- [Best Practices for Deploying Honeypots in 2025](https://securemyorg.com/best-practices-for-deploying-honeypots-in-2025/)

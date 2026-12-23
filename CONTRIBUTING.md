@@ -34,6 +34,7 @@ Choose by **primary function**, not marketing language:
 | Offensive Agent Skills | Skill packs or playbooks a coding agent loads for offensive work |
 | Offensive MCP Bridges | An MCP server that hands an existing security tool to an agent |
 | Defensive & Guardrail Tools | Detects or filters attacks (injection, PII, jailbreaks) |
+| LLM Honeypots | An LLM plays the target system to deceive attackers |
 | Agent Authorization & Governance | Authorizes, approves, blocks, or audits agent **actions** |
 | Benchmarks | Repeatable evaluation harnesses |
 | Playground | Labs and vulnerable apps |
