@@ -42,6 +42,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/controllability/jailbreak-evaluation?style=social) [**Jailbreak Evaluation**](https://github.com/controllability/jailbreak-evaluation): Python package for language model jailbreak evaluation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ventrova/sentinel-scan-cli?style=social) [**Sentinel Scan CLI**](https://github.com/Ventrova/sentinel-scan-cli): Free CLI running a 15-attack prompt-injection suite against your own LLM endpoint
+- ![GitHub Repo stars](https://img.shields.io/github/stars/mthamil107/prompt-shield?style=social) [**prompt-shield**](https://github.com/mthamil107/prompt-shield): Prompt-injection detection layer with 35 input detectors and 9 output scanners covering text-mention, context-invocation, encoding and multilingual variants. Apache-2.0.
 
 ### 🗡️ Autonomous Pentest Agents
 
