@@ -85,6 +85,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/keyless-agent?style=social) [**keyless-agent**](https://github.com/yashgupta-11/keyless-agent): Gives coding agents placeholder API keys swapped in by a local proxy, and removes keys leaked into agent files
 - ![GitHub Repo stars](https://img.shields.io/github/stars/xgbtxy/open-agentic-guard?style=social) [**Open Agentic Guard**](https://github.com/xgbtxy/open-agentic-guard): Checks agent inputs for prompt injection, bidirectional Trojan Source, and hidden Unicode tags
 - ![GitHub Repo stars](https://img.shields.io/github/stars/agent-cop/cop?style=social) [**Cop**](https://github.com/agent-cop/cop): Relay that checks an agent's model calls, tool calls and tool results against hosted detection rules
+- ![GitHub Repo stars](https://img.shields.io/github/stars/chanathepb-netizen/ori-guardrail-lora?style=social) [**ORI Guardrail LoRA**](https://github.com/chanathepb-netizen/ori-guardrail-lora): Clean-room MIT QLoRA safety guardrail (F1 0.9333, 0% over-refusal, 5.5x faster) and standalone RLVR eval sandbox for MCP tool poisoning and Thai/ASEAN PDPA
 
 ### 🔐 Agent Authorization & Governance
 
