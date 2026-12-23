@@ -262,6 +262,10 @@
 
 ---
 
+### 🍯 LLM Honeypots
+
+- ![GitHub Repo stars](https://img.shields.io/github/stars/0x4D31/galah?style=social) [**Galah**](https://github.com/0x4D31/galah): LLM-powered web honeypot that generates responses to any HTTP request
+
 ### 🔐 Agent Authorization & Governance
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/NVIDIA/OpenShell?style=social) [**OpenShell**](https://github.com/NVIDIA/OpenShell): Policy-enforced sandbox runtime for autonomous agents, isolating files, syscalls, network, and credentials
