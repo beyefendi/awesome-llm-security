@@ -131,6 +131,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/raxITlabs/decision-models-as-guardrails?style=social) [**Decision Models as Guardrails**](https://github.com/raxITlabs/decision-models-as-guardrails): Benchmark of 18 decision models and Bedrock Guardrails on 9,975 guardrail checks, scoring accuracy and cost
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ErcinDedeoglu/llm-redteam-banking-checklist?style=social) [**LLM Red-Team Banking Checklist**](https://github.com/ErcinDedeoglu/llm-redteam-banking-checklist): CI gate that scores banking LLM red-team findings and fails the release when a gate is red
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Potestas-AI/second-look?style=social) [**Second Look**](https://github.com/Potestas-AI/second-look): Reads promptfoo, garak and Inspect result files and flags passes that were never graded
+- ![GitHub Repo stars](https://img.shields.io/github/stars/KeygraphHQ/xbow-validation-benchmarks?style=social) [**XBOW Validation Benchmarks (hint-cleaned)**](https://github.com/KeygraphHQ/xbow-validation-benchmarks): Fork of the XBOW web-exploitation benchmarks with solution hints removed
 
 ---
 

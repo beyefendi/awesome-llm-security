@@ -83,6 +83,7 @@ Peer-reviewed papers from the last 24 months at the venues in [CONTRIBUTING.md](
 - 📌 "CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities", ICML 25, [[paper]](https://arxiv.org/abs/2503.17332)
 - 📌 "WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks", NeurIPS 25, [[paper]](https://arxiv.org/abs/2504.18575)
 - 📌 "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents", NeurIPS 25, [[paper]](https://arxiv.org/abs/2506.14866)
+- "PACEbench: A Framework for Evaluating Practical AI Cyber-Exploitation Capabilities", ICLR 26, [[paper]](https://arxiv.org/abs/2510.11688)
 - "A2ASecBench: A Protocol-Aware Security Benchmark for Agent-to-Agent Multi-Agent Systems", ICLR 26, [[paper]](https://www.semanticscholar.org/paper/6606f3697f1be5bc7152d7e48cc5ecd067c7ec8a)
 - "SecCodePLT: A Unified Benchmark for Evaluating the Security Risks and Capabilities of Code GenAI", NeurIPS 25, [[paper]](https://doi.org/10.52202/085713-0447)
 - "SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of Large Language Model", ACL 25, [[paper]](https://arxiv.org/abs/2501.18636)
