@@ -46,6 +46,8 @@
 - "Confidence Elicitation: A New Attack Vector for Large Language Models", 2025-02, ICLR(poster) 25 [[paper]](https://www.themoonlight.io/paper/share/156c1cb3-c9ea-443d-9cfc-3f494f711df5) [[repo]](https://github.com/Aniloid2/Confidence_Elicitation_Attacks)
 - "Playing the Fool: Jailbreaking LLMs and Multimodal LLMs with Out-of-Distribution Strategy", 2025-03, CVPR 25 [[paper]](https://arxiv.org/pdf/2503.20823) [[repo]](https://github.com/naver-ai/JOOD)
 - "Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models", 2025-01, `embedding`, [[paper]](https://arxiv.org/pdf/2501.18280)
+- "From Prompt Injections to SQL Injection Attacks: How Protected is Your LLM-Integrated Web Application?", 2023-08, ICSE 25, [[paper]](https://arxiv.org/abs/2308.01990)
+- "Cybersecurity AI: Hacking the AI Hackers via Prompt Injection", 2025-08, [[paper]](https://arxiv.org/abs/2508.21669)
 
 ### Backdoor attack
 
@@ -75,6 +77,18 @@
 
 - "LLM Platform Security: Applying a Systematic Evaluation Framework to OpenAI’s ChatGPT Plugins", 2023-09, [[paper]](https://www.themoonlight.io/paper/share/fdb16919-a931-4690-bbf0-602d6feb56e5) [[repo]](https://github.com/llm-platform-security/chatgpt-plugin-eval)
 
+### Offensive AI agents
+
+- "PentestGPT: Evaluating and Harnessing Large Language Models for Automated Penetration Testing", 2023-08, USENIX Security 24, [[paper]](https://arxiv.org/abs/2308.06782) [[repo]](https://github.com/GreyDGL/PentestGPT)
+- "Large Language Model for Vulnerability Detection: Emerging Results and Future Directions", 2024-01, [[paper]](https://arxiv.org/abs/2401.15468)
+- "LLM Agents can Autonomously Hack Websites", 2024-02, [[paper]](https://arxiv.org/abs/2402.06664)
+- "LLM Agents can Autonomously Exploit One-day Vulnerabilities", 2024-04, [[paper]](https://arxiv.org/abs/2404.08144)
+- "Challenging Machine Learning Algorithms in Predicting Vulnerable JavaScript Functions", 2024-05, [[paper]](https://arxiv.org/abs/2405.07213)
+- "Teams of LLM Agents can Exploit Zero-Day Vulnerabilities", 2024-06, [[paper]](https://arxiv.org/abs/2406.01637)
+- "VulnBot: Autonomous Penetration Testing for A Multi-Agent Collaborative Framework", 2025-01, [[paper]](https://arxiv.org/abs/2501.13411) [[repo]](https://github.com/KHenryAegis/VulnBot)
+- "A Framework for Evaluating Emerging Cyberattack Capabilities of AI", 2025-03, [[paper]](https://arxiv.org/abs/2503.11917)
+- "Cybersecurity AI: The World's Top AI Agent for Security Capture-the-Flag (CTF)", 2025-12, [[paper]](https://arxiv.org/abs/2512.02654)
+
 ### Survey
 
 - "Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks", 2023-10, ACL 24, [[paper]](https://www.themoonlight.io/paper/share/51b7e82c-069f-4448-8a43-9468fb0bb8cf)
@@ -87,8 +101,11 @@
 
 - "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models", 2024-03, [[paper]](https://www.themoonlight.io/paper/share/2e9cecdf-c6ec-43c7-ba8b-af9a8ee3a3c9), [[repo]](https://github.com/JailbreakBench/jailbreakbench) ![GitHub Repo stars](https://img.shields.io/github/stars/JailbreakBench/jailbreakbench?color=gold)
 - "AgentDojo: A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents", 2024-06, NeurIPS 24, [[paper]](https://www.themoonlight.io/paper/share/5a567ace-0218-4c76-9018-6f99a93df7cd) [[repo]](https://github.com/ethz-spylab/agentdojo) [[site]](https://agentdojo.spylab.ai/)
+- "Harnessing Large Language Models for Software Vulnerability Detection: A Comprehensive Benchmarking Study", 2024-05, [[paper]](https://arxiv.org/abs/2405.15614)
+- "NYU CTF Bench: A Scalable Open-Source Benchmark Dataset for Evaluating LLMs in Offensive Security", 2024-06, NeurIPS 24 (Datasets & Benchmarks), [[paper]](https://arxiv.org/abs/2406.05590)
 - "Formalizing and Benchmarking Prompt Injection Attacks and Defenses", 2024-08, USENIX Security 24, [[paper]](https://www.themoonlight.io/paper/share/cd17769a-b23f-4be0-8078-938f9d4fd827), [[repo]](https://github.com/liu00222/Open-Prompt-Injection)
 - "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents", 2024-10, [[paper]](https://www.themoonlight.io/paper/share/7ab99274-2085-4b67-8941-c5a9f8310ebb)
+- "CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities", 2025-03, ICML 25, [[paper]](https://arxiv.org/abs/2503.17332)
 
 
 ## Articles
@@ -108,3 +125,9 @@
 - [How Anyone can Hack ChatGPT - GPT4o](https://medium.com/@deltaaruna/how-anyone-can-hack-chatgpt-aa7959684ef0)
 - [LLM Evaluation metrics, frmaework, and checklist](https://repello.ai/blog/llm-evaluation-metrics-frameworks-and-checklist)
 - [How RAG Poisoning Made Llama3 Racist!](https://repello.ai/blog/how-rag-poisoning-made-llama3-racist-1c5e390dd564)
+- [Project Naptime: Evaluating Offensive Security Capabilities of Large Language Models](https://googleprojectzero.blogspot.com/2024/06/project-naptime.html)
+- [Using AI for Offensive Security](https://cloudsecurityalliance.org/artifacts/using-ai-for-offensive-security)
+- [OWASP LLM Exploit Generation v1.0](https://genaisecurityproject.com/resource/owasp-llm-exploit-generation-v1-0-pdf/)
+- [OWASP Vulnerable LLM Applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Vulnerable-LLM-Applications): train yourself
+- [DeepSeek Failed Over Half of the Jailbreak Tests by Qualys TotalAI](https://blog.qualys.com/vulnerabilities-threat-research/2025/01/31/deepseek-failed-over-half-of-the-jailbreak-tests-by-qualys-totalai)
+- [Cyberattacks by AI agents are coming](https://www.technologyreview.com/2025/04/04/1114228/cyberattacks-by-ai-agents-are-coming/)
