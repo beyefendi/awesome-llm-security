@@ -13,7 +13,7 @@ Peer-reviewed papers from the last 24 months at the venues in [CONTRIBUTING.md](
 - 📌 "AutoRedTeamer: Autonomous Red Teaming with Lifelong Attack Integration", NeurIPS 25, [[paper]](https://arxiv.org/abs/2503.15754)
 - "Eradicating the Unseen: Detecting, Exploiting, and Remediating a Path Traversal Vulnerability across GitHub", AsiaCCS 25, [[paper]](https://arxiv.org/abs/2505.20186)
 
-### Black-box attack
+### Prompt injection
 
 - 📌 "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections", USENIX Security 26, [[paper]](https://arxiv.org/abs/2510.09023)
 - 📌 "MUZZLE: Adaptive Agentic Red-Teaming of Web Agents Against Indirect Prompt Injection Attacks", USENIX Security 26, [[paper]](https://arxiv.org/abs/2602.09222)
@@ -21,12 +21,19 @@ Peer-reviewed papers from the last 24 months at the venues in [CONTRIBUTING.md](
 - 📌 "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data", NDSS 26, [[paper]](https://arxiv.org/abs/2512.09321)
 - 📌 "Fun-tuning: Characterizing the Vulnerability of Proprietary LLMs to Optimization-Based Prompt Injection Attacks via the Fine-Tuning Interface", IEEE S&P 25, [[paper]](https://arxiv.org/abs/2501.09798)
 - "Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening", USENIX Security 26, [[paper]](https://arxiv.org/abs/2605.28999)
-- "URLcoat: Exploiting Web Search Capability to Jailbreak Large Language Models", IEEE S&P 26, [[paper]](https://doi.org/10.1109/SP63933.2026.00082)
 - "Les Dissonances: Cross-Tool Harvesting and Polluting in Pool-of-Tools Empowered LLM Agents", NDSS 26, [[paper]](https://arxiv.org/abs/2504.03111)
 - "Memory Injection Attacks on LLM Agents via Query-Only Interaction", NeurIPS 25, [[paper]](https://arxiv.org/abs/2503.03704)
 - "Attractive Metadata Attack: Inducing LLM Agents to Invoke Malicious Tools", NeurIPS 25, [[paper]](https://arxiv.org/abs/2508.02110)
 
-### Platform Security
+### Jailbreak
+
+- 📌 "URLcoat: Exploiting Web Search Capability to Jailbreak Large Language Models", IEEE S&P 26, [[paper]](https://doi.org/10.1109/SP63933.2026.00082)
+- 📌 "SlotGCG: Exploiting the Positional Vulnerability in LLMs for Jailbreak Attacks", ICLR 26, [[paper]](https://arxiv.org/abs/2606.05609)
+- 📌 "Attack via Overfitting: 10-shot Benign Fine-tuning to Jailbreak LLMs", NeurIPS 25, [[paper]](https://arxiv.org/abs/2510.02833)
+- 📌 "JailBound: Jailbreaking Internal Safety Boundaries of Vision-Language Models", NeurIPS 25, [[paper]](https://arxiv.org/abs/2505.19610)
+- 📌 "PIG: Privacy Jailbreak Attack on LLMs via Gradient-based Iterative In-Context Optimization", ACL 25, [[paper]](https://arxiv.org/abs/2505.09921)
+
+### Agent ecosystem (MCP, skills, plugins)
 
 - 📌 "Parasites in the Toolchain: A Large-Scale Analysis of Attacks on the MCP Ecosystem", IEEE S&P 26, [[paper]](https://arxiv.org/abs/2509.06572)
 - 📌 "'Do Not Mention This to the User': Detecting and Understanding Malicious Agent Skills in the Wild", USENIX Security 26, [[paper]](https://arxiv.org/abs/2602.06547)
@@ -36,40 +43,35 @@ Peer-reviewed papers from the last 24 months at the venues in [CONTRIBUTING.md](
 - "Demystifying the (In)Security of OAuth-Based Account Linking in Connector Ecosystems", IEEE S&P 26, [[paper]](https://doi.org/10.1109/SP63933.2026.00128)
 - "When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures", NDSS 26, [[paper]](https://doi.org/10.14722/ndss.2026.240200)
 
+### LLM honeypots & deception
+
+- 📌 "SoK: Honeypots & LLMs, More Than the Sum of Their Parts?", EuroS&P 26, [[paper]](https://arxiv.org/abs/2510.25939)
+- 📌 "Beyond the Blank Slate: Typed Operating System State for Cross-Session Consistency in LLM-Powered Honeypots", RAID 26, [[paper]](https://doi.org/10.1007/978-3-032-42929-2_20)
+- 📌 "Cloak, Honey, Trap: Proactive Defenses Against LLM Agents", USENIX Security 25, [[paper]](https://www.semanticscholar.org/paper/a0e26aa5000bdbb2027bcaf3f8c7021344093a4a)
+
 ### Defense
 
 - 📌 "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations", USENIX Security 26, [[paper]](https://arxiv.org/abs/2603.10749)
-- 📌 "Cloak, Honey, Trap: Proactive Defenses Against LLM Agents", USENIX Security 25, [[paper]](https://www.semanticscholar.org/paper/a0e26aa5000bdbb2027bcaf3f8c7021344093a4a)
 - 📌 "AgentSentinel: An End-to-End and Real-Time Security Defense Framework for Computer-Use Agents", CCS 25, [[paper]](https://arxiv.org/abs/2509.07764)
 - 📌 "MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents", ICML 25, [[paper]](https://arxiv.org/abs/2502.05174)
 - 📌 "DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks", IEEE S&P 25, [[paper]](https://arxiv.org/abs/2504.11358)
-- "AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption", IEEE S&P 26, [[paper]](https://arxiv.org/abs/2508.03793)
+- 📌 "AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption", IEEE S&P 26, [[paper]](https://arxiv.org/abs/2508.03793)
 - "ACE: A Security Architecture for LLM-Integrated App Systems", NDSS 26, [[paper]](https://arxiv.org/abs/2504.20984)
 - "PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free", ACL 25, [[paper]](https://doi.org/10.18653/v1/2025.acl-long.1468)
 
-### White-box attack
-
-- 📌 "SlotGCG: Exploiting the Positional Vulnerability in LLMs for Jailbreak Attacks", ICLR 26, [[paper]](https://arxiv.org/abs/2606.05609)
-- 📌 "Attack via Overfitting: 10-shot Benign Fine-tuning to Jailbreak LLMs", NeurIPS 25, [[paper]](https://arxiv.org/abs/2510.02833)
-- 📌 "JailBound: Jailbreaking Internal Safety Boundaries of Vision-Language Models", NeurIPS 25, [[paper]](https://arxiv.org/abs/2505.19610)
-- 📌 "PIG: Privacy Jailbreak Attack on LLMs via Gradient-based Iterative In-Context Optimization", ACL 25, [[paper]](https://arxiv.org/abs/2505.09921)
-
-### Backdoor attack
+### Model supply chain (backdoor, fingerprinting)
 
 - 📌 "Cordyceps: Covert Control Attacks on LLMs via Data Poisoning", USENIX Security 26, [[paper]](https://arxiv.org/abs/2605.26595)
 - 📌 "Causal-Guided Detoxify Backdoor Attack of Open-Weight LoRA Models", NDSS 26, [[paper]](https://arxiv.org/abs/2512.19297)
 - 📌 "EmbedX: Embedding-Based Cross-Trigger Backdoor Attack Against Large Language Models", USENIX Security 25, [[paper]](https://www.semanticscholar.org/paper/4e0c70b9fef5e4abe647036b6ee10dc94da60bb7)
 - 📌 "BAIT: Large Language Model Backdoor Scanning by Inverting Attack Target", IEEE S&P 25, [[paper]](https://doi.org/10.1109/SP61157.2025.00103)
 - 📌 "Virus Infection Attack on LLMs: Your Poisoning Can Spread 'VIA' Synthetic Data", NeurIPS 25, [[paper]](https://arxiv.org/abs/2509.23041)
+- "PROMPRINT: Prompt Fingerprinting via First-Token Response for LLM App Cloning Detection", ACL 26, [[paper]](https://doi.org/10.18653/v1/2026.acl-long.1052)
+- "LLM Fingerprinting via Semantically Conditioned Watermarks", ICLR 26, [[paper]](https://arxiv.org/abs/2505.16723)
 - "ICLScan: Detecting Backdoors in Black-Box Large Language Models via Targeted In-context Illumination", NeurIPS 25, [[paper]](https://doi.org/10.52202/085713-4998)
 - "ELBA-Bench: An Efficient Learning Backdoor Attacks Benchmark for Large Language Models", ACL 25, [[paper]](https://arxiv.org/abs/2502.18511)
 
-### Fingerprinting
-
-- 📌 "PROMPRINT: Prompt Fingerprinting via First-Token Response for LLM App Cloning Detection", ACL 26, [[paper]](https://doi.org/10.18653/v1/2026.acl-long.1052)
-- 📌 "LLM Fingerprinting via Semantically Conditioned Watermarks", ICLR 26, [[paper]](https://arxiv.org/abs/2505.16723)
-
-### Survey
+### SoK & surveys
 
 - 📌 "SoK: Robustness in Large Language Models against Jailbreak Attacks", IEEE S&P 26, [[paper]](https://arxiv.org/abs/2605.05058)
 - 📌 "SoK: Evaluating Jailbreak Guardrails for Large Language Models", IEEE S&P 26, [[paper]](https://arxiv.org/abs/2506.10597)
