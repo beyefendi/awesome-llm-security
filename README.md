@@ -265,6 +265,7 @@
 ### 🍯 LLM Honeypots
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/0x4D31/galah?style=social) [**Galah**](https://github.com/0x4D31/galah): LLM-powered web honeypot that generates responses to any HTTP request
+- ![GitHub Repo stars](https://img.shields.io/github/stars/0x4D31/galah?style=social) [**Galah**](https://github.com/0x4D31/galah): LLM-powered web honeypot that generates responses to any HTTP request
 
 ### 🔐 Agent Authorization & Governance
 
