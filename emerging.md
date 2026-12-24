@@ -85,6 +85,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/keyless-agent?style=social) [**keyless-agent**](https://github.com/yashgupta-11/keyless-agent): Gives coding agents placeholder API keys swapped in by a local proxy, and removes keys leaked into agent files
 - ![GitHub Repo stars](https://img.shields.io/github/stars/xgbtxy/open-agentic-guard?style=social) [**Open Agentic Guard**](https://github.com/xgbtxy/open-agentic-guard): Checks agent inputs for prompt injection, bidirectional Trojan Source, and hidden Unicode tags
 - ![GitHub Repo stars](https://img.shields.io/github/stars/agent-cop/cop?style=social) [**Cop**](https://github.com/agent-cop/cop): Relay that checks an agent's model calls, tool calls and tool results against hosted detection rules
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Sophon-LLC/sophon-mcp?style=social) [**Sophon MCP**](https://github.com/Sophon-LLC/sophon-mcp): Offline CLI (`sophon-pdf-audit`), stdio MCP server, GitHub Action, and `pre-commit` hook that audits PDFs locally for failed redactions, metadata leaks, and incremental-save history before RAG or LLM ingestion
 
 ### 🔐 Agent Authorization & Governance
 
