@@ -259,6 +259,8 @@
 - [AIDEFEND](https://edward-playground.github.io/aidefense-framework/): Practical knowledge base for AI security defenses
 - [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard): Reference implementation for ASI06 (Memory Poisoning). Runtime defense for LLM agent memory.
 - [**Inola Cordon**](https://inola.ai/docs/models/cordon/): Indirect prompt injection detector for documents, web pages, emails and tool outputs before they reach LLMs or agents
+- [**DataVeilAI**](https://dataveilai.com/extension): Browser checker that flags secrets and personal data in AI prompts before send
+- [**RedactMint**](https://redactmint.pages.dev/): Client-side redactor for PII and secrets in AI prompts and logs
 
 ---
 
@@ -269,6 +271,7 @@
 ### 🔐 Agent Authorization & Governance
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/NVIDIA/OpenShell?style=social) [**OpenShell**](https://github.com/NVIDIA/OpenShell): Policy-enforced sandbox runtime for autonomous agents, isolating files, syscalls, network, and credentials
+- ![GitHub Repo stars](https://img.shields.io/github/stars/kenryu42/cc-safety-net?style=social) [**CC Safety Net**](https://github.com/kenryu42/cc-safety-net): Hook that blocks destructive commands and secret-file access by coding agents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/speakeasy-api/gram?style=social) [**Gram**](https://github.com/speakeasy-api/gram): MCP control plane that enforces agent access policies and logs tool activity
 - ![GitHub stars](https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social) [**Tenuo**](https://github.com/tenuo-ai/tenuo): Capability-based authorization for AI agents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lelu-ai/lelu?style=social) [**Lelu**](https://github.com/lelu-ai/lelu): Authorization engine gating agent tool calls on policy and prompt injection

@@ -33,15 +33,19 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AgentPostmortem/MCP-audit?style=social) [**MCP-audit**](https://github.com/AgentPostmortem/MCP-audit): Security scanner and linter for MCP servers with SARIF output
 - ![GitHub Repo stars](https://img.shields.io/github/stars/maxugc/crosscheck?style=social) [**crosscheck skillcheck**](https://github.com/maxugc/crosscheck): Scans an agent skill or MCP server for injection, exfiltration, and credential theft before install
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Frank-Masciopinto/ironheights?style=social) [**Ironheights**](https://github.com/Frank-Masciopinto/ironheights): Pre-install security scanner for OpenClaw/ClawHub agent skills (prompt injection, credential theft, tampering)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Tbench-AI/redbox?style=social) [**Tbench Redbox**](https://github.com/Tbench-AI/redbox): MCP firewall with tool lockfiles, a stdio proxy, and a coding-agent sandbox benchmark
 - ![GitHub Repo stars](https://img.shields.io/github/stars/strangertest-labs/stranger-test?style=social) [**stranger-test**](https://github.com/strangertest-labs/stranger-test): Two-user test for whether user B can reach user A's data on LangGraph agent servers, MCP gateways, and LLM caches
 - ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/skill-xray?style=social) [**skill-xray**](https://github.com/yashgupta-11/skill-xray): Pre-install scanner for agent skills, MCP servers and configs, and Claude Code or Codex plugins, with version diffs
 - ![GitHub Repo stars](https://img.shields.io/github/stars/juw12/goalie?style=social) [**Goalie**](https://github.com/juw12/goalie): Scans agent skills and MCP configs for hidden, disguised and poisoned instructions before they load
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ApatheticMioz/clawguard?style=social) [**ClawGuard**](https://github.com/ApatheticMioz/clawguard): Audits agent harness configs, MCP server definitions, and skill files on disk
+- ![GitHub Repo stars](https://img.shields.io/github/stars/kentsmallt/apify-mcp-security-auditor?style=social) [**MCP Security Auditor**](https://github.com/kentsmallt/apify-mcp-security-auditor): Audits MCP configs and repos for tool poisoning, leaked secrets, and unpinned packages
+- ![GitHub Repo stars](https://img.shields.io/github/stars/formtracklabs/verifeed-apify-integrations?style=social) [**Verifeed SkillGuard**](https://github.com/formtracklabs/verifeed-apify-integrations): Static pre-install scanner for agent skills, MCP server repos, and rule files
 
 ### 💣 Prompt Injection
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/controllability/jailbreak-evaluation?style=social) [**Jailbreak Evaluation**](https://github.com/controllability/jailbreak-evaluation): Python package for language model jailbreak evaluation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ventrova/sentinel-scan-cli?style=social) [**Sentinel Scan CLI**](https://github.com/Ventrova/sentinel-scan-cli): Free CLI running a 15-attack prompt-injection suite against your own LLM endpoint
+- ![GitHub Repo stars](https://img.shields.io/github/stars/cyberchecklists/prompt-injection-test-payloads?style=social) [**Prompt Injection Test Payloads**](https://github.com/cyberchecklists/prompt-injection-test-payloads): 60 canary prompt-injection test cases with a runner for OpenAI-compatible endpoints
 
 ### 🗡️ Autonomous Pentest Agents
 
@@ -66,6 +70,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/GetSHIM/shim-cli?style=social) [**shim-cli**](https://github.com/GetSHIM/shim-cli): Local hooks that mask secrets and PII in coding-agent tool results
 - ![GitHub Repo stars](https://img.shields.io/github/stars/pixiebrix/agent-browser-shield?style=social) [**Agent Browser Shield**](https://github.com/pixiebrix/agent-browser-shield): Browser extension stripping prompt injection and masking PII before pages reach an agent
 - ![GitHub stars](https://img.shields.io/github/stars/NeuralTrust/TrustGate?style=social) [**TrustGate**](https://github.com/NeuralTrust/TrustGate): Generative Application Firewall for GenAI Applications
+- ![GitHub Repo stars](https://img.shields.io/github/stars/mthamil107/prompt-shield?style=social) [**prompt-shield**](https://github.com/mthamil107/prompt-shield): Prompt-injection detector with input detectors and output scanners for LLM apps
 - ![GitHub Repo stars](https://img.shields.io/github/stars/purseclab/jailbreak-defense?style=social) [**Jailbreak Defense (Draft Models)**](https://github.com/purseclab/jailbreak-defense): Pre-model safeguard using draft models to screen inputs (CAIS'26)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/foro-sh/pii-mcp?style=social) [**pii-mcp**](https://github.com/foro-sh/pii-mcp): MCP middleware that redacts PII from tool results before they reach the model
 - ![GitHub Repo stars](https://img.shields.io/github/stars/selan-ai/whatileaked?style=social) [**whatileaked**](https://github.com/selan-ai/whatileaked): Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model
@@ -85,6 +90,11 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/keyless-agent?style=social) [**keyless-agent**](https://github.com/yashgupta-11/keyless-agent): Gives coding agents placeholder API keys swapped in by a local proxy, and removes keys leaked into agent files
 - ![GitHub Repo stars](https://img.shields.io/github/stars/xgbtxy/open-agentic-guard?style=social) [**Open Agentic Guard**](https://github.com/xgbtxy/open-agentic-guard): Checks agent inputs for prompt injection, bidirectional Trojan Source, and hidden Unicode tags
 - ![GitHub Repo stars](https://img.shields.io/github/stars/agent-cop/cop?style=social) [**Cop**](https://github.com/agent-cop/cop): Relay that checks an agent's model calls, tool calls and tool results against hosted detection rules
+- ![GitHub Repo stars](https://img.shields.io/github/stars/gwaydust/promptguardlocal-cli?style=social) [**PromptGuardLocal**](https://github.com/gwaydust/promptguardlocal-cli): Offline CLI that finds hidden prompt injections in skills, docs, Word, and PDFs
+- ![GitHub Repo stars](https://img.shields.io/github/stars/qkrgusdn1/genrank-citation-audit?style=social) [**Agent Shield (Lite)**](https://github.com/qkrgusdn1/genrank-citation-audit): Local prompt-injection scanner for web pages cited by AI answers
+- ![GitHub Repo stars](https://img.shields.io/github/stars/chanathepb-netizen/ori-guardrail-lora?style=social) [**ORI Guardrail LoRA**](https://github.com/chanathepb-netizen/ori-guardrail-lora): QLoRA safety adapter for Qwen that screens tool-output injection and PII leaks
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Sophon-LLC/sophon-mcp?style=social) [**Sophon MCP**](https://github.com/Sophon-LLC/sophon-mcp): Offline auditor for PDF redaction leaks, hidden text, and document metadata before RAG
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ronin93/grindfree-agent-security?style=social) [**GrindFree Agent Security**](https://github.com/ronin93/grindfree-agent-security): Hosted MCP checks that screen agent inputs, tool calls, and outputs for injection and leaks
 
 ### 🔐 Agent Authorization & Governance
 
@@ -94,6 +104,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/anthony-chaudhary/dos-kernel?style=social) [**DOS Kernel**](https://github.com/anthony-chaudhary/dos-kernel): Deterministic trust kernel verifying agent done-claims from git evidence
 - ![GitHub Repo stars](https://img.shields.io/github/stars/blitzcrieg1/agentmetry?style=social) [**Agentmetry**](https://github.com/blitzcrieg1/agentmetry): Records AI coding agent tool calls into a hash-chained log, flags risky sequences, forwards to your SIEM
 - ![GitHub Repo stars](https://img.shields.io/github/stars/onkarbadve/agy-auto?style=social) [**agy-auto**](https://github.com/onkarbadve/agy-auto): PreToolUse permission firewall for CLI agents with deterministic deny and scoped approvals
+- ![GitHub Repo stars](https://img.shields.io/github/stars/UzJu/Axivow?style=social) [**Axivow**](https://github.com/UzJu/Axivow): Self-hosted agent security platform with runtime policy, skill/MCP review, and audit
 - ![GitHub Repo stars](https://img.shields.io/github/stars/dislovelhl/acgs-lite?style=social) [**Acgs-lite**](https://github.com/dislovelhl/acgs-lite): Governance layer blocking unsafe agent actions with audit trails
 - ![GitHub Repo stars](https://img.shields.io/github/stars/otsoa-dubief/tenure?style=social) [**Tenure**](https://github.com/otsoa-dubief/tenure): Per-action-type earned autonomy for AI agents (preregistered rule): revoked on a mistake, signed audit ledger
 - ![GitHub Repo stars](https://img.shields.io/github/stars/phinq-co/phinq?style=social) [**Phinq**](https://github.com/phinq-co/phinq): Governance proxy with tool-call risk scoring, human approval, and audit log
@@ -112,12 +123,17 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/osimmoapies/sipar?style=social) [**Sipar**](https://github.com/osimmoapies/sipar): Agent language whose runtime blocks model-derived data from reaching shell commands, file writes or network requests
 - ![GitHub Repo stars](https://img.shields.io/github/stars/49Agents/browser-use-permission-layer?style=social) [**Browser use Permission Layer**](https://github.com/49Agents/browser-use-permission-layer): Asks before a browser agent pays, sends, deletes, uploads, or accepts terms
 - ![GitHub Repo stars](https://img.shields.io/github/stars/basartuncay/firebreak?style=social) [**Firebreak**](https://github.com/basartuncay/firebreak): MCP gateway that holds tool calls whose arguments came from untrusted tool output
+- ![GitHub Repo stars](https://img.shields.io/github/stars/justrunme/agent-security-contract?style=social) [**Agent Security Contract**](https://github.com/justrunme/agent-security-contract): Fail-closed policy gate for agent and MCP tool calls
 - ![GitHub Repo stars](https://img.shields.io/github/stars/kaygaaf/tattlr?style=social) [**tattlr**](https://github.com/kaygaaf/tattlr): Reads local coding-agent logs and can hook those agents to block risky tool calls
 - ![GitHub Repo stars](https://img.shields.io/github/stars/auditailhq/auditail?style=social) [**Auditail**](https://github.com/auditailhq/auditail): Policy checks for agent tool calls: spending limits, human approval, kill switch and tamper-evident audit log
 - ![GitHub Repo stars](https://img.shields.io/github/stars/mylessaulibio/stop-authority-kit?style=social) [**Stop Authority Kit**](https://github.com/mylessaulibio/stop-authority-kit): Checklist, stop owner card, and drill log for who can halt an AI agent and how quickly
 - ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/seisin?style=social) [**seisin**](https://github.com/carlostapiacl/seisin): Per-role folders and keys for several coding agents in one repo, enforced by an OS sandbox
 - ![GitHub Repo stars](https://img.shields.io/github/stars/z99wE/soloknuckle?style=social) [**Soloknuckle**](https://github.com/z99wE/soloknuckle): Local MCP server that blocks destructive agent commands and flags secrets in generated diffs
 - ![GitHub Repo stars](https://img.shields.io/github/stars/rxlee123/mcp-guard-core?style=social) [**MCP Guard Core**](https://github.com/rxlee123/mcp-guard-core): Checks MCP tool names against an allowlist and restricts file reads to a configured directory
+- ![GitHub Repo stars](https://img.shields.io/github/stars/aniketatgithub/txguard?style=social) [**txguard**](https://github.com/aniketatgithub/txguard): Flight recorder for coding agents that journals mutations and restores the before-state
+- ![GitHub Repo stars](https://img.shields.io/github/stars/justrunme/airlock?style=social) [**Airlock**](https://github.com/justrunme/airlock): Execution firewall that runs allowed agent code in a disposable gVisor sandbox
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Klajdi00/vigia-ai-seatbelt?style=social) [**VIGIA**](https://github.com/Klajdi00/vigia-ai-seatbelt): Prototype that limits what an agent can see and spend, with approval, stop, and audit
+- ![GitHub Repo stars](https://img.shields.io/github/stars/omegonalphariy-hub/human-approval-gate-n8n?style=social) [**Human Approval Gate for n8n**](https://github.com/omegonalphariy-hub/human-approval-gate-n8n): n8n workflow that pauses risky agent actions for approval and denies on timeout
 
 ---
 
@@ -132,6 +148,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ErcinDedeoglu/llm-redteam-banking-checklist?style=social) [**LLM Red-Team Banking Checklist**](https://github.com/ErcinDedeoglu/llm-redteam-banking-checklist): CI gate that scores banking LLM red-team findings and fails the release when a gate is red
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Potestas-AI/second-look?style=social) [**Second Look**](https://github.com/Potestas-AI/second-look): Reads promptfoo, garak and Inspect result files and flags passes that were never graded
 - ![GitHub Repo stars](https://img.shields.io/github/stars/KeygraphHQ/xbow-validation-benchmarks?style=social) [**XBOW Validation Benchmarks (hint-cleaned)**](https://github.com/KeygraphHQ/xbow-validation-benchmarks): Fork of the XBOW web-exploitation benchmarks with solution hints removed
+- ![GitHub Repo stars](https://img.shields.io/github/stars/swarmproof/costbomb?style=social) [**costbomb**](https://github.com/swarmproof/costbomb): Fuzzer that finds agent inputs causing runaway token spend and denial-of-wallet
 
 ---
 
@@ -140,6 +157,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ReversecLabs/llm-vulnerable-recruitment-app?style=social) [**LLM CV Screener**](https://github.com/ReversecLabs/llm-vulnerable-recruitment-app)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/RishabhPande/memory-poison-lab?style=social) [**Memory Poisoning Lab**](https://github.com/RishabhPande/memory-poison-lab): Synthetic memory-poisoning lab with scripted agents, origin-aware defenses and bounded repair
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Excession-Labs/prompt-injection-lab?style=social) [**Indirect prompt injection lab**](https://github.com/Excession-Labs/prompt-injection-lab): Mock support-agent lab for measuring indirect prompt injection and defenses
+- ![GitHub Repo stars](https://img.shields.io/github/stars/cyberchecklists/vulnerable-llm-lab?style=social) [**Vulnerable LLM Lab**](https://github.com/cyberchecklists/vulnerable-llm-lab): Local vulnerable AI helpdesk with 10 OWASP LLM Top 10 challenges
 
 ### 🚩 CTF Agents
 
@@ -156,5 +174,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub stars](https://img.shields.io/github/stars/UCF-ML-Research/TrojText?style=social) [TrojText](https://github.com/UCF-ML-Research/TrojText): Trojan attacks on text classifiers
 - ![GitHub stars](https://img.shields.io/github/stars/clearloveclearlove/BadActs?style=social) [BadActs](https://github.com/clearloveclearlove/BadActs): Backdoor attacks via activation steering
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Continuum-AI-Corp/Orca-AI-Incident-Archive?style=social) [**Orca AI Incident Archive**](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive): Sourced database of real-world AI agent security incidents, flagging confirmed harm and AI involvement
+- ![GitHub Repo stars](https://img.shields.io/github/stars/swarmproof/agent-postmortems?style=social) [**agent-postmortems**](https://github.com/swarmproof/agent-postmortems): Structured registry of AI agent failure reports, separating incidents from demonstrated hazards
 - ![GitHub stars](https://img.shields.io/github/stars/naimul011/backdoor_attacks_on_fine-tuned_llama?style=social) [Backdoor Attacks on Fine-tuned LLaMA](https://github.com/naimul011/backdoor_attacks_on_fine-tuned_llama): Backdoor attacks on fine-tuned LLaMA
 - ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/denial-detours?style=social) [**denial-detours**](https://github.com/carlostapiacl/denial-detours): Study of what coding agents do after the sandbox denies a write to another role's file
+- ![GitHub Repo stars](https://img.shields.io/github/stars/aniketatgithub/skill-detonation-census?style=social) [**Skill Detonation Census**](https://github.com/aniketatgithub/skill-detonation-census): Census of 3,204 agent skills using static checks and sandbox detonation
