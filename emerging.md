@@ -133,6 +133,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/justrunme/airlock?style=social) [**Airlock**](https://github.com/justrunme/airlock): Execution firewall that runs allowed agent code in a disposable gVisor sandbox
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Klajdi00/vigia-ai-seatbelt?style=social) [**VIGIA**](https://github.com/Klajdi00/vigia-ai-seatbelt): Prototype that limits what an agent can see and spend, with approval, stop, and audit
 - ![GitHub Repo stars](https://img.shields.io/github/stars/omegonalphariy-hub/human-approval-gate-n8n?style=social) [**Human Approval Gate for n8n**](https://github.com/omegonalphariy-hub/human-approval-gate-n8n): n8n workflow that pauses risky agent actions for approval and denies on timeout
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Chargezen/sovereign-browser-companion?style=social) [**Sovereign Browser Companion**](https://github.com/Chargezen/sovereign-browser-companion): Local MV3 browser extension and 127.0.0.1 bridge gating Shadow-AI pastes and DOM writes with ONNX and Qwen3-4B
 
 ---
 
