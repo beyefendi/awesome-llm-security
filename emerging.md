@@ -45,6 +45,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/controllability/jailbreak-evaluation?style=social) [**Jailbreak Evaluation**](https://github.com/controllability/jailbreak-evaluation): Python package for language model jailbreak evaluation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ventrova/sentinel-scan-cli?style=social) [**Sentinel Scan CLI**](https://github.com/Ventrova/sentinel-scan-cli): Free CLI running a 15-attack prompt-injection suite against your own LLM endpoint
 - ![GitHub Repo stars](https://img.shields.io/github/stars/cyberchecklists/prompt-injection-test-payloads?style=social) [**Prompt Injection Test Payloads**](https://github.com/cyberchecklists/prompt-injection-test-payloads): 60 canary prompt-injection test cases with a runner for OpenAI-compatible endpoints
+- ![GitHub Repo stars](https://img.shields.io/github/stars/xuxu298/p07check?style=social) [**p07check**](https://github.com/xuxu298/p07check): Single-file runner of 69 prompt-injection attacks against your own chatbot or n8n chat webhook
 
 ### 🗡️ Autonomous Pentest Agents
 
