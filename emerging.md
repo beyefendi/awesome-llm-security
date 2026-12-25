@@ -37,6 +37,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/skill-xray?style=social) [**skill-xray**](https://github.com/yashgupta-11/skill-xray): Pre-install scanner for agent skills, MCP servers and configs, and Claude Code or Codex plugins, with version diffs
 - ![GitHub Repo stars](https://img.shields.io/github/stars/juw12/goalie?style=social) [**Goalie**](https://github.com/juw12/goalie): Scans agent skills and MCP configs for hidden, disguised and poisoned instructions before they load
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ApatheticMioz/clawguard?style=social) [**ClawGuard**](https://github.com/ApatheticMioz/clawguard): Audits agent harness configs, MCP server definitions, and skill files on disk
+- ![GitHub Repo stars](https://img.shields.io/github/stars/formtracklabs/verifeed-apify-integrations?style=social) [**Verifeed SkillGuard**](https://github.com/formtracklabs/verifeed-apify-integrations): Static pre-install scanner for agent skills (SKILL.md), MCP server repos, and rule files
 
 ### 💣 Prompt Injection
 
