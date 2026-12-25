@@ -118,6 +118,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/seisin?style=social) [**seisin**](https://github.com/carlostapiacl/seisin): Per-role folders and keys for several coding agents in one repo, enforced by an OS sandbox
 - ![GitHub Repo stars](https://img.shields.io/github/stars/z99wE/soloknuckle?style=social) [**Soloknuckle**](https://github.com/z99wE/soloknuckle): Local MCP server that blocks destructive agent commands and flags secrets in generated diffs
 - ![GitHub Repo stars](https://img.shields.io/github/stars/rxlee123/mcp-guard-core?style=social) [**MCP Guard Core**](https://github.com/rxlee123/mcp-guard-core): Checks MCP tool names against an allowlist and restricts file reads to a configured directory
+- ![GitHub Repo stars](https://img.shields.io/github/stars/omegonalphariy-hub/human-approval-gate-n8n?style=social) [**Human Approval Gate for n8n**](https://github.com/omegonalphariy-hub/human-approval-gate-n8n): n8n workflow template that pauses risky agent actions for Telegram approval and denies on timeout
 
 ---
 
