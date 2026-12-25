@@ -499,10 +499,10 @@ def main() -> int:
             upsert_pr_comment(report)
             print("Posted/updated PR comment.", file=sys.stderr)
         except Exception as exc:
-            # Fork PRs historically 403 without pull_request_target; never hide the report.
+            # Never hide the report if posting fails.
             print(f"warning: could not post PR comment: {exc}", file=sys.stderr)
             print(
-                "hint: ensure workflow uses pull_request_target (or a PAT) so comments work on forks.",
+                "hint: pr-comment.yml posts the report from the uploaded artifact.",
                 file=sys.stderr,
             )
 

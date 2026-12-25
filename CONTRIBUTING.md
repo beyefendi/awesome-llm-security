@@ -12,7 +12,7 @@ To add, remove, or change something, open a **pull request**. PRs that match thi
 |------|------|
 | [README.md](README.md) | GitHub projects with **≥ 50 stars** (or non-GitHub resources without a star badge) |
 | [emerging.md](emerging.md) | GitHub projects with **&lt; 50 stars** |
-| [papers.md](papers.md) | Academic papers |
+| [papers.md](papers.md) | Peer-reviewed papers, rules in [Papers](#papers) |
 | [deprecated.md](deprecated.md) | Do not add here — maintainers move entries when projects disappear, commercialize, or become inactive |
 
 If your project later reaches 50★, open a PR to move it from `emerging.md` to `README.md`.
@@ -34,6 +34,7 @@ Choose by **primary function**, not marketing language:
 | Offensive Agent Skills | Skill packs or playbooks a coding agent loads for offensive work |
 | Offensive MCP Bridges | An MCP server that hands an existing security tool to an agent |
 | Defensive & Guardrail Tools | Detects or filters attacks (injection, PII, jailbreaks) |
+| LLM Honeypots | An LLM plays the target system to deceive attackers |
 | Agent Authorization & Governance | Authorizes, approves, blocks, or audits agent **actions** |
 | Benchmarks | Repeatable evaluation harnesses |
 | Playground | Labs and vulnerable apps |
@@ -97,6 +98,21 @@ Problems: wraps to multiple lines, too long, marketing language.
 2. **One entry per project** — do not duplicate across sections.
 3. **Live link** — repo/site must be public and reachable.
 4. **Not already listed** — search `README.md` and `emerging.md` first.
+
+---
+
+## Papers
+
+`papers.md` lists what is new, not what is most cited: the field moves too fast for citation counts.
+
+1. **Venue:** published at one of these venues (arXiv-only preprints are not listed):
+   - Security: IEEE S&P, USENIX Security, CCS, NDSS, EuroS&P, ESORICS, ACSAC, AsiaCCS, RAID, ISC, IFIP SEC, WiSec, WOOT, AISec, SaTML, DFRWS
+   - ML / NLP: NeurIPS, ICML, ICLR, ACL
+2. **Window:** the last 24 months, counted from the venue date, not the arXiv date. Papers that fall out move to [deprecated.md](deprecated.md#papers-out-of-window); nothing is deleted.
+3. **Format:** `- "Title", VENUE YY, [[paper]](link)`. Link the arXiv abstract when one exists, otherwise the DOI.
+4. **Order:** within a section, 📌 picks first, then newest first.
+5. **📌 Picks:** at most 5 per section, set by the maintainers; a PR may propose a swap.
+6. **Sweep:** maintainers search the venues every quarter and open one PR with new papers, papers leaving the window and pick swaps.
 
 ---
 

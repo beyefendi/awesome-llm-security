@@ -1,0 +1,58 @@
+name: List PR comment
+
+# Posts the List PR check report on the PR. Runs from the default branch with a
+# write token, but never checks out or runs PR code: the artifact is data only,
+# and its PR number must match the checked commit before anything is posted.
+on:
+  workflow_run:
+    workflows: ["List PR check"]
+    types: [completed]
+
+permissions:
+  actions: read
+  pull-requests: write
+
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download report
+        id: dl
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: pr-check-report
+          path: report
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Post or update the PR comment
+        if: steps.dl.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          pr=$(head -c 12 report/pr-number | tr -cd '0-9')
+          [ -n "$pr" ] || { echo "No PR number in artifact"; exit 1; }
+          pr_head=$(gh api "repos/${REPO}/pulls/${pr}" --jq .head.sha)
+          if [ "$pr_head" != "$RUN_HEAD_SHA" ]; then
+            echo "PR #${pr} head ${pr_head} does not match checked commit ${RUN_HEAD_SHA}; not posting."
+            exit 0
+          fi
+          [ -s report/report.md ] || { echo "Empty report"; exit 1; }
+          marker='<!-- awesome-llm-security-pr-check -->'
+          body=$(head -c 60000 report/report.md)
+          case "$body" in *"$marker"*) ;; *) body="${marker}
+          ${body}";; esac
+          existing=$(gh api "repos/${REPO}/issues/${pr}/comments" --paginate \
+            --jq ".[] | select(.user.login == \"github-actions[bot]\" and (.body | contains(\"${marker}\"))) | .id" | head -1)
+          if [ -n "$existing" ]; then
+            gh api -X PATCH "repos/${REPO}/issues/comments/${existing}" -f body="$body" > /dev/null
+            echo "Updated comment ${existing} on PR #${pr}"
+          else
+            gh api -X POST "repos/${REPO}/issues/${pr}/comments" -f body="$body" > /dev/null
+            echo "Posted comment on PR #${pr}"
+          fi

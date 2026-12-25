@@ -52,6 +52,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/johnhalloran321/mcpSafetyScanner?style=social) [**MCP Safety Scanner**](https://github.com/johnhalloran321/mcpSafetyScanner) Automated MCP safety auditing and remediation using Agents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/alexgreensh/repo-forensics?style=social) [**Repo Forensics**](https://github.com/alexgreensh/repo-forensics): Offline scanner for agent repos, skills, plugins, and MCP servers detecting supply-chain and injection risk
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sinewaveai/agent-security-scanner-mcp?style=social) [**Agent Security Scanner MCP**](https://github.com/sinewaveai/agent-security-scanner-mcp) MCP server for scanning code for web vulnerabilities, prompt injection, and AI-hallucinated package detection
+- ![GitHub Repo stars](https://img.shields.io/github/stars/devlab-group/mcp-scanner?style=social) [**DevLab MCP Scanner**](https://github.com/devlab-group/mcp-scanner): Scanner for MCP servers: traces tool inputs to sinks in source and npm/PyPI packages, checks auth on live servers
 - ![GitHub Repo stars](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer?style=social) [**Agent Reliability Analyzer**](https://github.com/trustabl/agent-reliability-analyzer): Offline scanner for agent and MCP server code that reports reliability gaps and applies the fixes
 - ![GitHub Repo stars](https://img.shields.io/github/stars/trustabl/agent-network-access-probe?style=social) [**Trustabl Probe**](https://github.com/trustabl/agent-network-access-probe): Runs an agent tool in a sandbox and drafts a least-privilege network policy from what it actually reached
 - ![GitHub stars](https://img.shields.io/github/stars/wearetyomsmnv/Awesome-LLM-agent-Security?style=social) [**Awesome LLM Agent Security**](https://github.com/wearetyomsmnv/Awesome-LLM-agent-Security) LLM agent security resources, attacks, vulnerabilities
@@ -261,12 +262,19 @@
 - [AIDEFEND](https://edward-playground.github.io/aidefense-framework/): Practical knowledge base for AI security defenses
 - [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard): Reference implementation for ASI06 (Memory Poisoning). Runtime defense for LLM agent memory.
 - [**Inola Cordon**](https://inola.ai/docs/models/cordon/): Indirect prompt injection detector for documents, web pages, emails and tool outputs before they reach LLMs or agents
+- [**DataVeilAI**](https://dataveilai.com/extension): Browser checker that flags secrets and personal data in AI prompts before send
+- [**RedactMint**](https://redactmint.pages.dev/): Client-side redactor for PII and secrets in AI prompts and logs
 
 ---
+
+### 🍯 LLM Honeypots
+
+- ![GitHub Repo stars](https://img.shields.io/github/stars/0x4D31/galah?style=social) [**Galah**](https://github.com/0x4D31/galah): LLM-powered web honeypot that generates responses to any HTTP request
 
 ### 🔐 Agent Authorization & Governance
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/NVIDIA/OpenShell?style=social) [**OpenShell**](https://github.com/NVIDIA/OpenShell): Policy-enforced sandbox runtime for autonomous agents, isolating files, syscalls, network, and credentials
+- ![GitHub Repo stars](https://img.shields.io/github/stars/kenryu42/cc-safety-net?style=social) [**CC Safety Net**](https://github.com/kenryu42/cc-safety-net): Hook that blocks destructive commands and secret-file access by coding agents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/speakeasy-api/gram?style=social) [**Gram**](https://github.com/speakeasy-api/gram): MCP control plane that enforces agent access policies and logs tool activity
 - ![GitHub stars](https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social) [**Tenuo**](https://github.com/tenuo-ai/tenuo): Capability-based authorization for AI agents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lelu-ai/lelu?style=social) [**Lelu**](https://github.com/lelu-ai/lelu): Authorization engine gating agent tool calls on policy and prompt injection
@@ -294,6 +302,7 @@
 - ![GitHub stars](https://img.shields.io/github/stars/pdparchitect/llm-hacking-database?style=social) [**LLM Hacking Database**](https://github.com/pdparchitect/llm-hacking-database): Attacks against LLMs
 - [**Helium Model Worldview Benchmark**](https://huggingface.co/datasets/HeliumTrades/helium-model-worldview-benchmark): 304 paired cue-swap prompts measuring refusal and bias flip consistency across models
 - [**Agentic AI Test Checklist 110**](https://huggingface.co/datasets/srinivaspadmanabhuni/agentic-ai-test-checklist-110): Manual test checklist for tool-using agents, including prompt-injection and OWASP agent-security cases
+- ![GitHub Repo stars](https://img.shields.io/github/stars/lucagioacchini/auto-pen-bench?style=social) [**AutoPenBench**](https://github.com/lucagioacchini/auto-pen-bench): Vulnerable containers benchmarking generative agents on penetration testing
 
 ---
 

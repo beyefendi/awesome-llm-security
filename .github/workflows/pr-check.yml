@@ -1,22 +1,25 @@
 name: List PR check
 
-# pull_request_target gives a base-repo token so fork PRs get a sticky comment.
-# We only run the workflow/script from the base branch; PR list files are fetched as data.
+# Runs with a read-only token and no secrets, so fork PRs are safe to check.
+# The trusted script comes from the base commit; PR list files are fetched as data.
+# The report goes into an artifact; pr-comment.yml posts it on the PR.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
 
 permissions:
   contents: read
-  pull-requests: write
+  pull-requests: read
 
 jobs:
   check-list-entries:
     name: Format, stars, links
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout base branch (trusted scripts only)
+      - name: Checkout base commit (trusted scripts only)
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -32,6 +35,9 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           set -euo pipefail
+          mkdir -p report
+          echo "${PR_NUMBER}" > report/pr-number
+          echo "${HEAD_SHA}" > report/head-sha
 
           touched=$(gh api "repos/${REPO}/pulls/${PR_NUMBER}/files" --paginate \
             --jq '[.[].filename] | map(select(.=="README.md" or .=="emerging.md")) | length')
@@ -62,18 +68,25 @@ jobs:
               --jq '.files[] | select(.filename=="emerging.md") | .patch // empty' || true
           } > /tmp/list.diff
 
-          echo "DIFF_FILE=/tmp/list.diff" >> "$GITHUB_ENV"
           echo "BASE_SHA=${BASE_SHA}" >> "$GITHUB_ENV"
           echo "HEAD_SHA=${HEAD_SHA}" >> "$GITHUB_ENV"
-          echo "PR_NUMBER=${PR_NUMBER}" >> "$GITHUB_ENV"
           echo "SKIP_CHECK=0" >> "$GITHUB_ENV"
 
       - name: Run PR check
+        id: check
         if: env.SKIP_CHECK != '1'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           DIFF_FILE: /tmp/list.diff
-          POST_PR_COMMENT: "true"
-          REPORT_FILE: pr-check-report.md
+          POST_PR_COMMENT: "false"
+          REPORT_FILE: report/report.md
         run: python3 .github/scripts/pr-check.py
+
+      - name: Upload report for pr-comment.yml
+        if: always() && env.SKIP_CHECK == '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pr-check-report
+          path: report/
+          retention-days: 7
