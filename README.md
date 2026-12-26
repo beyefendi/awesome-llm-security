@@ -170,6 +170,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/prutxvi/cybersentry?style=social) [**CyberSentry**](https://github.com/prutxvi/cybersentry): Autonomous agent for website penetration testing.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/vmihalis/hacker-bob?style=social) [**Hacker Bob**](https://github.com/vmihalis/hacker-bob): Autonomous bug bounty hunter on a local MCP runtime.
 - ![GitHub Repo stars](https://img.shields.io/github/stars/snow10100/pena?style=social) [**BreachSeek - PENA**](https://github.com/snow10100/pena): Multi-agent system that automates penetration testing.
+- [**Barrion**](https://barrion.io/ai-pentesting): Commercial agentic pentesting for web apps and APIs, on demand or on a schedule
 
 ---
 
