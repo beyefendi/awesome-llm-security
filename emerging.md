@@ -94,6 +94,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/chanathepb-netizen/ori-guardrail-lora?style=social) [**ORI Guardrail LoRA**](https://github.com/chanathepb-netizen/ori-guardrail-lora): QLoRA safety adapter for Qwen that screens tool-output injection and PII leaks
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Sophon-LLC/sophon-mcp?style=social) [**Sophon MCP**](https://github.com/Sophon-LLC/sophon-mcp): Offline auditor for PDF redaction leaks, hidden text, and document metadata before RAG
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ronin93/grindfree-agent-security?style=social) [**GrindFree Agent Security**](https://github.com/ronin93/grindfree-agent-security): Hosted MCP checks that screen agent inputs, tool calls, and outputs for injection and leaks
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Jalendar10/argus-guard?style=social) [**ARGUS Guard 4B**](https://github.com/Jalendar10/argus-guard): Fine-tuned 4B guard that checks prompts, tool output and MCP descriptions and returns allow, sanitize or block
 
 ### 🔐 Agent Authorization & Governance
 
