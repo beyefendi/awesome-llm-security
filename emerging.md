@@ -40,7 +40,9 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/kentsmallt/apify-mcp-security-auditor?style=social) [**MCP Security Auditor**](https://github.com/kentsmallt/apify-mcp-security-auditor): Audits MCP configs and repos for tool poisoning, leaked secrets, and unpinned packages
 - ![GitHub Repo stars](https://img.shields.io/github/stars/formtracklabs/verifeed-apify-integrations?style=social) [**Verifeed SkillGuard**](https://github.com/formtracklabs/verifeed-apify-integrations): Static pre-install scanner for agent skills, MCP server repos, and rule files
 - ![GitHub Repo stars](https://img.shields.io/github/stars/9bzero/is-this-skill-safe?style=social) [**is-this-skill-safe**](https://github.com/9bzero/is-this-skill-safe): Scans SKILL.md and MCP configs for prompt injection, secret harvesting, exfiltration and hidden Unicode
-- ![GitHub Repo stars](https://img.shields.io/github/stars/9bzero/is-this-agent-memory-safe?style=social) [**is-this-agent-memory-safe**](https://github.com/9bzero/is-this-agent-memory-safe): Audits agent memory for poisoned instructions, hidden Unicode and Arabic/BiDi deception  ### 💣 Prompt Injection
+- ![GitHub Repo stars](https://img.shields.io/github/stars/9bzero/is-this-agent-memory-safe?style=social) [**is-this-agent-memory-safe**](https://github.com/9bzero/is-this-agent-memory-safe): Audits agent memory for poisoned instructions, hidden Unicode and Arabic/BiDi deception
+
+### 💣 Prompt Injection
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/controllability/jailbreak-evaluation?style=social) [**Jailbreak Evaluation**](https://github.com/controllability/jailbreak-evaluation): Python package for language model jailbreak evaluation
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ventrova/sentinel-scan-cli?style=social) [**Sentinel Scan CLI**](https://github.com/Ventrova/sentinel-scan-cli): Free CLI running a 15-attack prompt-injection suite against your own LLM endpoint
