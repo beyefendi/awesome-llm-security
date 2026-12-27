@@ -326,6 +326,7 @@
 - [**PromptTrace**](https://prompttrace.airedlab.com): Prompt injection and AI security 10 labs + 15-level CTF with real LLMs.
 - [**AI RiskAtlas**](https://riskatlas.principle.sg): Interactive LLM and agent security lab with incident cases and attack simulations
 - [**RansomLeak AI Security**](https://ransomleak.com/exercises/clawdbot-prompt-injection/): Browser exercise on indirect prompt injection against an AI assistant
+- [**AI Agent Payment Challenge**](https://nikxius.com/tools/ai-agent-payment-challenge): Ten payments an agent wants to send; choose pay or stop, then see why
 
 ### 🚩 CTF Agents
 
