@@ -354,6 +354,7 @@
 - [**Agent Skill Security Scan**](https://upskill.coach/research/agent-skill-security): Study of 121 agent skill repos and MCP servers scanned for prompt injection, secret exfiltration, and vulnerable deps
 - [**No login required: the most common MCP vulnerability**](https://mcp.devlab.group/research): Study of 4,133 open-source MCP servers: 137 confirmed vulnerabilities, most often a server with no login on the network
 - [**Why Proxy-Variable Agent Sandboxes Fail**](https://webofmike.com/agent-egress-control-bypasses/): Lab reproducing four agent egress bypasses against a proxy-variable policy, and the CONNECT-time check that stops them
+- [**Agent Parts — OAuth and read-only MCP access**](https://agentparts.dev/data/mcp-oauth-read-only/): Checks whether provider docs place OAuth and a read-only control on the same connection for 24 MCP servers
 
 ---
 
