@@ -39,6 +39,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ApatheticMioz/clawguard?style=social) [**ClawGuard**](https://github.com/ApatheticMioz/clawguard): Audits agent harness configs, MCP server definitions, and skill files on disk
 - ![GitHub Repo stars](https://img.shields.io/github/stars/kentsmallt/apify-mcp-security-auditor?style=social) [**MCP Security Auditor**](https://github.com/kentsmallt/apify-mcp-security-auditor): Audits MCP configs and repos for tool poisoning, leaked secrets, and unpinned packages
 - ![GitHub Repo stars](https://img.shields.io/github/stars/formtracklabs/verifeed-apify-integrations?style=social) [**Verifeed SkillGuard**](https://github.com/formtracklabs/verifeed-apify-integrations): Static pre-install scanner for agent skills, MCP server repos, and rule files
+- ![GitHub Repo stars](https://img.shields.io/github/stars/Ajayprakashk7/manifestsift?style=social) [**ManifestSift**](https://github.com/Ajayprakashk7/manifestsift): Offline scanner for MCP configs and Agent Skills, CLI + GitHub Action + SARIF
 
 ### 💣 Prompt Injection
 
