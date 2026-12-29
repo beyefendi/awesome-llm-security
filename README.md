@@ -270,6 +270,7 @@
 ### 🍯 LLM Honeypots
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/0x4D31/galah?style=social) [**Galah**](https://github.com/0x4D31/galah): LLM-powered web honeypot that generates responses to any HTTP request
+- [**Atavacron Labs AI-Scanner Decoy Tarpit**](https://atavacron.com/tarpit/): Live scoreboard of scanner and AI agent probes caught by fake admin paths, AI agent honey paths and a link maze
 
 ### 🔐 Agent Authorization & Governance
 
@@ -326,6 +327,7 @@
 - [**PromptTrace**](https://prompttrace.airedlab.com): Prompt injection and AI security 10 labs + 15-level CTF with real LLMs.
 - [**AI RiskAtlas**](https://riskatlas.principle.sg): Interactive LLM and agent security lab with incident cases and attack simulations
 - [**RansomLeak AI Security**](https://ransomleak.com/exercises/clawdbot-prompt-injection/): Browser exercise on indirect prompt injection against an AI assistant
+- [**Atavacron Labs Prompt-Injection Test Page**](https://atavacron.com/canary/): Labeled sandbox with four harmless hidden instructions to check whether your own AI browser or summarizer follows them
 
 ### 🚩 CTF Agents
 
