@@ -133,6 +133,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/justrunme/airlock?style=social) [**Airlock**](https://github.com/justrunme/airlock): Execution firewall that runs allowed agent code in a disposable gVisor sandbox
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Klajdi00/vigia-ai-seatbelt?style=social) [**VIGIA**](https://github.com/Klajdi00/vigia-ai-seatbelt): Prototype that limits what an agent can see and spend, with approval, stop, and audit
 - ![GitHub Repo stars](https://img.shields.io/github/stars/omegonalphariy-hub/human-approval-gate-n8n?style=social) [**Human Approval Gate for n8n**](https://github.com/omegonalphariy-hub/human-approval-gate-n8n): n8n workflow that pauses risky agent actions for approval and denies on timeout
+- ![GitHub Repo stars](https://img.shields.io/github/stars/avinashgaurav/taintwall?style=social) [**taintwall**](https://github.com/avinashgaurav/taintwall): TypeScript library that holds agent write and send tool calls for approval after outside text is read
 
 ---
 
