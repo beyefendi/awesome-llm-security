@@ -290,6 +290,7 @@
 - [**kosa8**](https://kosa8.com): MicroVM sandboxes for AI agents: egress allow-list, keys outside the sandbox, human approvals, and a signed audit log
 - [**Vidai Control Room**](https://vidaicontrol.com/platform/): AI gateway in your own network enforcing budgets, PII masking and model rules per team, agent or key
 - [**AgentKeyRoute**](https://agentkeyroute.com): AI gateway for coding agents and apps: per-key policy, PII/PHI redaction, sensitivity-based routing and audit log
+- [**Vasreno**](https://vasreno.com/): Runtime firewall for AI agents: deny-by-default tool calls, exfiltration blocking, human approval, audit log
 
 ---
 
