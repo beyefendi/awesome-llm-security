@@ -119,8 +119,8 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/carlostapiacl/tartaros?style=social) [**TartarOS**](https://github.com/carlostapiacl/tartaros): Local OS sandbox for coding agents: secrets out of reach, egress allowlist, git hooks read-only
 - ![GitHub Repo stars](https://img.shields.io/github/stars/BGMLAI/gate.cat?style=social) [**gate.cat**](https://github.com/BGMLAI/gate.cat): Deterministic action veto blocking destructive coding-agent commands before execution
 - ![GitHub Repo stars](https://img.shields.io/github/stars/raintree-technology/policystrata?style=social) [**PolicyStrata**](https://github.com/raintree-technology/policystrata): Deterministic policy regression testing and runtime decision gates for LLM data agents
-- ![GitHub Repo stars](https://img.shields.io/github/stars/osimmoapies/sipar?style=social[**Sipar**](https://github.com/osimmoapies/sipar): Agent language whose runtime blocks model-derived data from reaching shell commands, file writes or network requests
-[GitHub Repo stars](https://img.shields.io/github/stars/whereisdw/ward?style=social) [**ward**](https://github.com/whereisdw/ward): Read-only CLI auditing local Claude Code and Codex session logs for secret leaks and risky commands
+- ![GitHub Repo stars](https://img.shields.io/github/stars/osimmoapies/sipar?style=social) [**Sipar**](https://github.com/osimmoapies/sipar): Agent language whose runtime blocks out-of-capability effects by construction.
+- ![GitHub Repo stars](https://img.shields.io/github/stars/whereisdw/ward?style=social) [**ward**](https://github.com/whereisdw/ward): Read-only CLI auditing local Claude Code and Codex session logs for secret leaks and risky commands
 - ![GitHub Repo stars](https://img.shields.io/github/stars/hamidmatiny/aegis?style=social) [**AEGIS**](https://github.com/hamidmatiny/aegis): LLM gateway with agent-gate tool permissioning and Ed25519 audit trails
 - ![GitHub Repo stars](https://img.shields.io/github/stars/49-Agents/browser-use-permission-layer?style=social) [**Browser use Permission Layer**](https://github.com/49-Agents/browser-use-permission-layer): Asks before a browser agent pays, sends, deletes, uploads, or accepts terms
 - ![GitHub Repo stars](https://img.shields.io/github/stars/basartuncay/firebreak?style=social) [**Firebreak**](https://github.com/basartuncay/firebreak): MCP gateway that holds tool calls whose arguments came from untrusted tool output
@@ -139,7 +139,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/sasiel/agent-incidenttest?style=social) [**agent-incidenttest**](https://github.com/sasiel/agent-incidenttest): Checks Claude Code and Devin CLI permission settings against commands from real agent data-loss incidents
 - ![GitHub Repo stars](https://img.shields.io/github/stars/idioma/txguard?style=social) [**TxGuard**](https://github.com/idioma/txguard): Pre-sign firewall that simulates an agent's EVM or Solana transaction and returns allow, warn, or block
 - ![GitHub Repo stars](https://img.shields.io/github/stars/avinashgaurav/taintwall?style=social) [**taintwall**](https://github.com/avinashgaurav/taintwall): Holds agent write and send tool calls for approval after the agent reads outside text
-- - ![GitHub Repo stars](https://img.shields.io/github/stars/Ajayprakashk7/access-quarantine?style=social) [**access-quarantine**](https://github.com/Ajayprakashk7/access-quarantine): Kill switch for machine access grants; reversible, dry-run by default.
+ - ![GitHub Repo stars](https://img.shields.io/github/stars/Ajayprakashk7/access-quarantine?style=social) [**access-quarantine**](https://github.com/Ajayprakashk7/access-quarantine): Kill switch for machine access grants; reversible, dry-run by default.
 
 ---
 
