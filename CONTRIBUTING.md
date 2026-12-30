@@ -98,6 +98,8 @@ Problems: wraps to multiple lines, too long, marketing language.
 2. **One entry per project** — do not duplicate across sections.
 3. **Live link** — repo/site must be public and reachable.
 4. **Not already listed** — search `README.md` and `emerging.md` first.
+5. **Inside the section** — keep the line above the `---` that closes the section. A line after that divider is outside the list.
+6. **No leading space** — the line must start with `- `. A leading space skips the format check.
 
 ---
 
@@ -122,13 +124,14 @@ Before opening a PR, confirm:
 
 - [ ] Added under the correct section (and correct file: README vs emerging)
 - [ ] Entry matches the format above
-- [ ] Description is a **single line** (does not wrap)
+- [ ] Line starts with `- ` (no leading space) and sits above the section-closing `---`
+- [ ] Description is a **single line** (does not wrap) and has no extra links
 - [ ] Placed in **star order** within the section
 - [ ] Stars badge `OWNER/REPO` matches the link (or no badge for non-GitHub)
 - [ ] Not a duplicate
 - [ ] PR title names the project; body is short (optional disclosure if you maintain it)
 
-A GitHub Action comments on PRs that touch `README.md` / `emerging.md` with mechanical checks (format, badge/link, live repo, ★ threshold). Fix ❌ errors before asking for review; ⚠️ warnings are guidance.
+A GitHub Action comments on PRs that touch `README.md` / `emerging.md` with mechanical checks (format, leading spaces, section bounds, badge/link, live repo, ★ threshold, extra description links, same-day batches). Fix ❌ errors before asking for review; ⚠️ warnings are guidance.
 ---
 
 ## Scope

@@ -2,7 +2,8 @@
 """Mechanical PR checks for awesome-llm-security list entries.
 
 Validates format, badge/link match, live repo, star threshold (README vs
-emerging), duplicates, description length, and rough star order.
+emerging), duplicates, description length, rough star order, leading spaces,
+section bounds, extra links in the description, and same-day PR batches.
 Does not judge topical fit, section choice, or merge vs commit — maintainers do.
 """
 
@@ -48,6 +49,8 @@ LINK_ONLY_LINE = re.compile(
 )
 
 SECTION_HEADER = re.compile(r"^### ")
+MD_LINK = re.compile(r"\[[^\]]+\]\([^)]+\)")
+BARE_URL = re.compile(r"https?://")
 
 
 @dataclass
@@ -189,6 +192,14 @@ def check_entry(entry: AddedEntry, existing_before: set[str], file_text: str) ->
             )
         )
 
+    if MD_LINK.search(desc) or BARE_URL.search(desc):
+        entry.findings.append(
+            Finding(
+                "warn",
+                "Description contains a link or URL. Keep one short sentence; put labels at the end of the line.",
+            )
+        )
+
     if entry.kind == "link_only":
         entry.findings.append(
             Finding("info", "Link-only entry (no star badge) — OK for non-GitHub resources.")
@@ -305,7 +316,47 @@ def check_entry(entry: AddedEntry, existing_before: set[str], file_text: str) ->
             )
 
 
+def outside_section(file_text: str, line_no: int) -> bool:
+    """True when the added line sits after a section-closing --- divider."""
+    lines = file_text.splitlines()
+    idx = line_no - 1
+    if idx < 0 or idx >= len(lines):
+        return False
+    for j in range(idx - 1, -1, -1):
+        stripped = lines[j].strip()
+        if not stripped:
+            continue
+        if stripped.startswith("### ") or stripped.startswith("## "):
+            return False
+        if stripped == "---":
+            return True
+        # Stay inside the current block until a header or divider.
+    return False
+
+
 def classify_line(path: str, line_no: int, text: str) -> AddedEntry | None:
+    raw = text
+    leading_ws = bool(text) and text[0].isspace()
+    trailing_ws = bool(text) and text[-1].isspace()
+    text = text.strip()
+    if leading_ws and text.startswith("- "):
+        entry = classify_line(path, line_no, text)
+        if entry is None:
+            entry = AddedEntry(file=path, line_no=line_no, raw=raw, kind="unknown")
+        entry.raw = raw
+        entry.findings.insert(
+            0,
+            Finding(
+                "error",
+                "Remove the leading space so the line starts with `- `. "
+                "A leading space skips the rest of the list checks.",
+            ),
+        )
+        if trailing_ws:
+            entry.findings.append(
+                Finding("warn", "Remove trailing whitespace from the list line.")
+            )
+        return entry
     if not text.startswith("- "):
         return None
     m = GITHUB_LINE.match(text)
@@ -329,24 +380,76 @@ def classify_line(path: str, line_no: int, text: str) -> AddedEntry | None:
                     f"Badge `{bo}/{br}` does not match link `{lo}/{lr}`.",
                 )
             )
+        entry.raw = raw
+        if trailing_ws:
+            entry.findings.append(
+                Finding("warn", "Remove trailing whitespace from the list line.")
+            )
         return entry
     m2 = LINK_ONLY_LINE.match(text)
     if m2:
-        return AddedEntry(
+        entry = AddedEntry(
             file=path,
             line_no=line_no,
-            raw=text,
+            raw=raw,
             kind="link_only",
             name=m2.group("name"),
             desc=m2.group("desc"),
         )
+        if trailing_ws:
+            entry.findings.append(
+                Finding("warn", "Remove trailing whitespace from the list line.")
+            )
+        return entry
     if "shields.io" in text or "github.com/" in text:
-        return AddedEntry(file=path, line_no=line_no, raw=text, kind="unknown")
+        entry = AddedEntry(file=path, line_no=line_no, raw=raw, kind="unknown")
+        if trailing_ws:
+            entry.findings.append(
+                Finding("warn", "Remove trailing whitespace from the list line.")
+            )
+        return entry
     return None
 
 
-def render_report(entries: list[AddedEntry]) -> tuple[str, int, int]:
+def same_day_batch_finding() -> Finding | None:
+    """Warn when the same author opened several PRs on the same UTC day."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    author = os.environ.get("PR_AUTHOR")
+    created = os.environ.get("PR_CREATED_AT")
+    pr_number = os.environ.get("PR_NUMBER")
+    if not (repo and author and created):
+        return None
+    day = created[:10]
+    try:
+        pulls = github_api(f"/repos/{repo}/pulls?state=all&per_page=100")
+    except Exception:
+        return None
+    if not isinstance(pulls, list):
+        return None
+    numbers: list[int] = []
+    for pull in pulls:
+        user = (pull.get("user") or {}).get("login")
+        created_at = pull.get("created_at") or ""
+        number = pull.get("number")
+        if user == author and created_at.startswith(day) and isinstance(number, int):
+            numbers.append(number)
+    numbers = sorted(set(numbers))
+    if len(numbers) < 2:
+        return None
+    listed = ", ".join(f"#{n}" for n in numbers)
+    current = f"#{pr_number}" if pr_number else "this PR"
+    return Finding(
+        "warn",
+        f"{author} opened {len(numbers)} pull requests on {day} ({listed}). "
+        f"Review {current} as part of that batch.",
+    )
+
+
+def render_report(
+    entries: list[AddedEntry], extra_findings: list[Finding] | None = None
+) -> tuple[str, int, int]:
     errors = warns = 0
+    extra_findings = extra_findings or []
     lines = [
         "<!-- awesome-llm-security-pr-check -->",
         "## List entry check",
@@ -356,12 +459,25 @@ def render_report(entries: list[AddedEntry]) -> tuple[str, int, int]:
         "Scope follows the list: the same kind of security work already in `README.md` or `emerging.md` is in scope, including when the tool is an MCP server or plugin. This check does not decide scope.",
         "",
     ]
+    for f in extra_findings:
+        icon = {"error": "❌", "warn": "⚠️", "info": "ℹ️"}[f.level]
+        lines.append(f"- {icon} **{f.level}:** {f.message}")
+        if f.level == "error":
+            errors += 1
+        elif f.level == "warn":
+            warns += 1
+    if extra_findings:
+        lines.append("")
     if not entries:
         lines += [
             "_No new list bullet lines detected in `README.md` / `emerging.md`._",
             "",
         ]
-        return "\n".join(lines), 0, 0
+        if extra_findings:
+            lines.append("---")
+            lines.append(f"**Summary:** {errors} error(s), {warns} warning(s).")
+            lines.append("")
+        return "\n".join(lines), errors, warns
 
     for e in entries:
         title = e.name or e.raw[:60]
@@ -384,7 +500,7 @@ def render_report(entries: list[AddedEntry]) -> tuple[str, int, int]:
     if errors:
         lines.append("")
         lines.append(
-            "Please fix errors (format, badge/link match, wrong file for star count, dead repo) and push again."
+            "Please fix errors (format, leading spaces, section bounds, badge/link match, wrong file for star count, dead repo) and push again."
         )
     lines.append("")
     return "\n".join(lines), errors, warns
@@ -484,9 +600,23 @@ def main() -> int:
     }
 
     for e in entries:
+        if outside_section(file_texts[e.file], e.line_no):
+            e.findings.insert(
+                0,
+                Finding(
+                    "error",
+                    "Entry is after the section-closing `---`. "
+                    "Place it inside the section, above that divider.",
+                ),
+            )
         check_entry(e, existing_before, file_texts[e.file])
 
-    report, errors, warns = render_report(entries)
+    extra: list[Finding] = []
+    batch = same_day_batch_finding()
+    if batch:
+        extra.append(batch)
+
+    report, errors, warns = render_report(entries, extra)
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         Path(summary_path).write_text(report + "\n", encoding="utf-8")
