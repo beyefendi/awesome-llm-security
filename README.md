@@ -267,6 +267,7 @@
 - [**RedactMint**](https://redactmint.pages.dev/): Client-side redactor for PII and secrets in AI prompts and logs
 
 ---
+- [**Alook Claude Code Guardrails Builder**](https://alook.ai/tools/claude-code-guardrails-builder): Free browser-local generator and validator for Claude Code `settings.json` deny rules and PreToolUse security hooks (by [Alook](https://github.com/alookai/alook), Apache-2.0).
 
 ### 🍯 LLM Honeypots
 
