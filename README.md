@@ -290,6 +290,7 @@
 - [**kosa8**](https://kosa8.com): MicroVM sandboxes for AI agents: egress allow-list, keys outside the sandbox, human approvals, and a signed audit log
 - [**Vidai Control Room**](https://vidaicontrol.com/platform/): AI gateway in your own network enforcing budgets, PII masking and model rules per team, agent or key
 - [**AgentKeyRoute**](https://agentkeyroute.com): AI gateway for coding agents and apps: per-key policy, PII/PHI redaction, sensitivity-based routing and audit log
+- [**Vasreno**](https://vasreno.com/): Runtime firewall for AI agents: deny-by-default tool calls, exfiltration blocking, human approval, audit log
 
 ---
 
@@ -326,6 +327,8 @@
 - [**PromptTrace**](https://prompttrace.airedlab.com): Prompt injection and AI security 10 labs + 15-level CTF with real LLMs.
 - [**AI RiskAtlas**](https://riskatlas.principle.sg): Interactive LLM and agent security lab with incident cases and attack simulations
 - [**RansomLeak AI Security**](https://ransomleak.com/exercises/clawdbot-prompt-injection/): Browser exercise on indirect prompt injection against an AI assistant
+- [**AI Agent Payment Challenge**](https://nikxius.com/tools/ai-agent-payment-challenge): Ten payments an agent wants to send; choose pay or stop, then see why
+- [**Atavacron Labs Prompt-Injection Test Page**](https://atavacron.com/canary/): Labeled sandbox with four harmless hidden instructions for testing an AI browser or summarizer
 
 ### 🚩 CTF Agents
 
@@ -354,6 +357,7 @@
 - [**Agent Skill Security Scan**](https://upskill.coach/research/agent-skill-security): Study of 121 agent skill repos and MCP servers scanned for prompt injection, secret exfiltration, and vulnerable deps
 - [**No login required: the most common MCP vulnerability**](https://mcp.devlab.group/research): Study of 4,133 open-source MCP servers: 137 confirmed vulnerabilities, most often a server with no login on the network
 - [**Why Proxy-Variable Agent Sandboxes Fail**](https://webofmike.com/agent-egress-control-bypasses/): Lab reproducing four agent egress bypasses against a proxy-variable policy, and the CONNECT-time check that stops them
+- [**Agent Parts — OAuth and read-only MCP access**](https://agentparts.dev/data/mcp-oauth-read-only/): Checks whether provider docs place OAuth and a read-only control on the same connection for 24 MCP servers
 
 ---
 
