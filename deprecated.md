@@ -10,6 +10,12 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ExtendedUser/pasteguard?style=social) [**PasteGuard**](https://github.com/ExtendedUser/pasteguard): Client-side secret/PII scanner for text before pasting into AI chats
 - ![GitHub Repo stars](https://img.shields.io/github/stars/shleder/vetto?style=social) [**Vetto**](https://github.com/shleder/vetto): Daemon-less OS sandbox for AI coding agents with Landlock/seccomp and egress allowlists
 - ![GitHub Repo stars](https://img.shields.io/github/stars/AIPentest/CyberStrikeAI?style=social) [**CyberStrikeAI**](https://github.com/AIPentest/CyberStrikeAI): AI pentest workspace with agents, MCP tools, and attack-chain evidence. ![misused](https://img.shields.io/badge/misused-b91c1c?style=flat)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ArmorerLabs/Armorer-Guard?style=social) [**Armorer Guard**](https://github.com/ArmorerLabs/Armorer-Guard) Local Rust scanner for AI-agent prompt injection and dangerous tool-call context
+- ![GitHub Repo stars](https://img.shields.io/github/stars/AgentPostmortem/MCP-audit?style=social) [**MCP-audit**](https://github.com/AgentPostmortem/MCP-audit): Security scanner and linter for MCP servers with SARIF output
+- ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/skill-xray?style=social) [**skill-xray**](https://github.com/yashgupta-11/skill-xray): Pre-install scanner for agent skills, MCP servers and configs, and Claude Code or Codex plugins, with version diffs
+- ![GitHub Repo stars](https://img.shields.io/github/stars/yashgupta-11/keyless-agent?style=social) [**keyless-agent**](https://github.com/yashgupta-11/keyless-agent): Gives coding agents placeholder API keys swapped in by a local proxy, and removes keys leaked into agent files
+- ![GitHub stars](https://img.shields.io/github/stars/MrLightful/scopra?style=social) [**Scopra**](https://github.com/MrLightful/scopra): Business-rule policy SDK for evaluating agent input and output before actions run
+- ![GitHub Repo stars](https://img.shields.io/github/stars/auditailhq/auditail?style=social) [**Auditail**](https://github.com/auditailhq/auditail): Policy checks for agent tool calls: spending limits, human approval, kill switch and tamper-evident audit log
 
 ## Inactive
 
