@@ -41,6 +41,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/9bzero/is-this-skill-safe?style=social) [**is-this-skill-safe**](https://github.com/9bzero/is-this-skill-safe): Scans SKILL.md and MCP configs for prompt injection, secret harvesting, exfiltration and hidden Unicode
 - ![GitHub Repo stars](https://img.shields.io/github/stars/litmiq/mcp-security-scanner?style=social) [**Litmiq Agent & MCP Security Scan**](https://github.com/litmiq/mcp-security-scanner): CLI and GitHub Action that statically scans MCP server and agent repos and grades them A+ to F
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Ajayprakashk7/manifestsift?style=social) [**ManifestSift**](https://github.com/Ajayprakashk7/manifestsift): Offline scanner for MCP configs and Agent Skills, with a CLI, GitHub Action, and SARIF output
+- ![GitHub Repo stars](https://img.shields.io/github/stars/treecreeper-dev/check?style=social) [**Treecreeper**](https://github.com/treecreeper-dev/check): Fails CI when an approved agent skill, plugin or MCP server has changed, using a lock file and a version record
 
 ### 💣 Prompt Injection
 
