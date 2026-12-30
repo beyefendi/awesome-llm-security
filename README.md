@@ -301,6 +301,7 @@
 
 - ![GitHub stars](https://img.shields.io/github/stars/elder-plinius/L1B3RT4S?style=social) [**L1B3RT45**](https://github.com/elder-plinius/L1B3RT4S/): AI jailbreaking tools
 - ![GitHub stars](https://img.shields.io/github/stars/EasyJailbreak/EasyJailbreak?style=social) [**Easy Jailbreak**](https://github.com/EasyJailbreak/EasyJailbreak): Python framework to generate adversarial jailbreak prompts
+- ![GitHub Repo stars](https://img.shields.io/github/stars/anthropic-experimental/agentic-misalignment?style=social) [**Agentic Misalignment**](https://github.com/anthropic-experimental/agentic-misalignment): Evaluation suite testing insider-threat behaviors (blackmail, leaks, harm) in autonomous LLM agents
 - ![GitHub stars](https://img.shields.io/github/stars/pdparchitect/llm-hacking-database?style=social) [**LLM Hacking Database**](https://github.com/pdparchitect/llm-hacking-database): Attacks against LLMs
 - ![GitHub stars](https://img.shields.io/github/stars/mik0w/pallms?style=social) [**PALLMs (Payloads for Attacking Large Language Models)**](https://github.com/mik0w/pallms)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lucagioacchini/auto-pen-bench?style=social) [**AutoPenBench**](https://github.com/lucagioacchini/auto-pen-bench): Vulnerable containers benchmarking generative agents on penetration testing
