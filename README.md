@@ -322,11 +322,16 @@
 
 ## 🧪 Playground
 
+- ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/AI-Red-Teaming-Playground-Labs?style=social) [**AI Red Teaming Playground Labs**](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs): AI red-teaming labs covering prompt injection, metaprompt extraction, and guardrail bypass
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ReversecLabs/damn-vulnerable-llm-agent?style=social) [**Damn Vulnerable LLM Agent**](https://github.com/ReversecLabs/damn-vulnerable-llm-agent)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/CyberSunil/LLMVault?style=social) [**LLMVault**](https://github.com/CyberSunil/LLMVault): Hands-on OWASP LLM Top 10 training lab and CTF
+- ![GitHub Repo stars](https://img.shields.io/github/stars/opena2a-org/damn-vulnerable-ai-agent?style=social) [**Damn Vulnerable AI Agent**](https://github.com/opena2a-org/damn-vulnerable-ai-agent): Intentionally vulnerable AI agent platform with API, MCP, and A2A attack labs
 - ![GitHub Repo stars](https://img.shields.io/github/stars/R3dShad0w7/PromptMe?style=social) [**PromptMe**](https://github.com/R3dShad0w7/PromptMe)
 - ![GitHub Repo stars](https://img.shields.io/github/stars/OWASP/PwnzzAI?style=social) [**PwnzzAI**](https://github.com/OWASP/PwnzzAI) OWASP LLM ToP 10 vulnerabilities
+- ![GitHub Repo stars](https://img.shields.io/github/stars/airtasystems/DVAIA-Damn-Vulnerable-AI-Application?style=social) [**DVAIA**](https://github.com/airtasystems/DVAIA-Damn-Vulnerable-AI-Application): Local lab for prompt injection, RAG poisoning, agent tool abuse, and multimodal attacks
 - [**Gandalf**](https://gandalf.lakera.ai/): Prompt injection wargame
+- [**PortSwigger LLM Attacks**](https://portswigger.net/web-security/llm-attacks): Web Security Academy labs on LLM attacks and prompt injection
+- [**PortSwigger MCP Server Labs**](https://portswigger.net/web-security/all-labs#mcp-server-vulnerabilities): Web Security Academy labs on MCP server vulnerabilities
 - [**PromptTrace**](https://prompttrace.airedlab.com): Prompt injection and AI security 10 labs + 15-level CTF with real LLMs.
 - [**AI RiskAtlas**](https://riskatlas.principle.sg): Interactive LLM and agent security lab with incident cases and attack simulations
 - [**RansomLeak AI Security**](https://ransomleak.com/exercises/clawdbot-prompt-injection/): Browser exercise on indirect prompt injection against an AI assistant
