@@ -100,6 +100,7 @@ These stay visible for discovery while they gain traction. On periodic review th
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Sophon-LLC/sophon-mcp?style=social) [**Sophon MCP**](https://github.com/Sophon-LLC/sophon-mcp): Offline auditor for PDF redaction leaks, hidden text, and document metadata before RAG
 - ![GitHub Repo stars](https://img.shields.io/github/stars/ronin93/grindfree-agent-security?style=social) [**GrindFree Agent Security**](https://github.com/ronin93/grindfree-agent-security): Hosted MCP checks that screen agent inputs, tool calls, and outputs for injection and leaks
 - ![GitHub Repo stars](https://img.shields.io/github/stars/Chargezen/sovereign-browser-companion?style=social) [**Sovereign Browser Companion**](https://github.com/Chargezen/sovereign-browser-companion): Browser extension that blocks Shadow-AI pastes and holds risky portal actions for a person
+- ![GitHub Repo stars](https://img.shields.io/github/stars/elmagdouby-sudo/agentshield?style=social) [**AgentShield**](https://github.com/elmagdouby-sudo/agentshield): Zero-dependency Python (<1ms) stdio firewall for MCP tool poisoning, DNS-pinned SSRF, and Mod-97/Luhn DLP
 
 ### 🔐 Agent Authorization & Governance
 
