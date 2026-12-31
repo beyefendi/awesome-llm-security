@@ -21,7 +21,7 @@
 
 The repo is still public, and maintenance has stopped. Archived repos belong here. A year without a commit is only a signal: move a project when its README also says it is unmaintained. Finished papers and stable tools stay on the list.
 
-- ![GitHub Repo stars](https://img.shields.io/github/stars/aliasrobotics/cai?style=social) [**CAI**](https://github.com/aliasrobotics/cai)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/aliasrobotics/cai?style=social) [**CAI**](https://github.com/aliasrobotics/cai): Framework for building cybersecurity AI agents; the team now offers CSI (Cybersecurity Superintelligence)
 - ![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social) [**LLM-Guard**](https://github.com/protectai/llm-guard): Tool for securing LLM interactions (replaced rebuff)
 - ![GitHub stars](https://img.shields.io/github/stars/lakeraai/pint-benchmark?style=social) [**Lakera PINT Benchmark**](https://github.com/lakeraai/pint-benchmark): Benchmark for prompt injection detection
 
