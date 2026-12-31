@@ -56,6 +56,7 @@ Peer-reviewed papers from the last 24 months at the venues in [CONTRIBUTING.md](
 - 📌 "MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents", ICML 25, [[paper]](https://arxiv.org/abs/2502.05174)
 - 📌 "DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks", IEEE S&P 25, [[paper]](https://arxiv.org/abs/2504.11358)
 - 📌 "AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption", IEEE S&P 26, [[paper]](https://arxiv.org/abs/2508.03793)
+- "Retrieval-Augmented Defense: Adaptive and Controllable Jailbreak Prevention for Large Language Models", ACL 26, [[paper]](https://arxiv.org/abs/2508.16406)
 - "ACE: A Security Architecture for LLM-Integrated App Systems", NDSS 26, [[paper]](https://arxiv.org/abs/2504.20984)
 - "PIGuard: Prompt Injection Guardrail via Mitigating Overdefense for Free", ACL 25, [[paper]](https://doi.org/10.18653/v1/2025.acl-long.1468)
 
