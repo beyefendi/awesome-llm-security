@@ -294,7 +294,7 @@
 - [**Vidai Control Room**](https://vidaicontrol.com/platform/): AI gateway in your own network enforcing budgets, PII masking and model rules per team, agent or key
 - [**AgentKeyRoute**](https://agentkeyroute.com): AI gateway for coding agents and apps: per-key policy, PII/PHI redaction, sensitivity-based routing and audit log
 - [**Vasreno**](https://vasreno.com/): Runtime firewall for AI agents: deny-by-default tool calls, exfiltration blocking, human approval, audit log
-- [**ChronoVM**](https://chronovm.com/docs/security): Hardware-isolated bare-metal Linux 6.12 KVM microVM sandboxes for AI agents with Split-TCB secret proxy (0 raw keys in VM), Seccomp:2 + egress firewall, per-worker hard spend caps, $0/hr human-approval freeze gates, and signed execution receipts
+- [**ChronoVM**](https://chronovm.com/docs/security): Bare-metal KVM microVM sandboxes for AI agents: Split-TCB secret proxy, egress firewall, HITL freeze gates & receipts
 
 ---
 
