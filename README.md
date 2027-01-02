@@ -256,7 +256,7 @@
 - ![GitHub Repo stars](https://img.shields.io/github/stars/arekusandr/last_layer?style=social) [**Last Layer**](https://github.com/arekusandr/last_layer): Low-latency pre-filter for prompt injection prevention
 - ![GitHub Repo stars](https://img.shields.io/github/stars/jnMetaCode/shellward?style=social) [**ShellWard**](https://github.com/jnMetaCode/shellward): AI Agent security middleware
 - ![GitHub Repo stars](https://img.shields.io/github/stars/future-agi/agent-learning-kit?style=social) [**AI Evaluation**](https://github.com/future-agi/agent-learning-kit): Guardrail scanners (jailbreak, PII, prompt-injection); AutoEval pipelines
-- ![GitHub stars](https://img.shields.io/github/stars/KOKOSde/localmod?style=social) [**LocalMod**](https://github.com/KOKOSde/localmod): Self-hosted content moderation API with prompt injection detection, toxicity filtering, PII detection, and NSFW filtering
+- ![GitHub stars](https://img.shields.io/github/stars/KOKOSde/localmod?style=social) [**LocalMod**](https://github.com/KOKOSde/localmod): Self-hosted content moderation API that detects prompt injection, toxicity, PII and NSFW content
 - ![GitHub Repo stars](https://img.shields.io/github/stars/arsbr/Veritensor?style=social) [**Veritensor**](https://github.com/arsbr/Veritensor): AI model scanner to detect Pickle/PyTorch malware, check licenses, and verify HF hashes
 - ![GitHub stars](https://img.shields.io/github/stars/NeuralTrust/TrustGate?style=social) [**TrustGate**](https://github.com/NeuralTrust/TrustGate): Generative Application Firewall for GenAI Applications
 - ![GitHub Repo stars](https://img.shields.io/github/stars/occludra/gateway?style=social) [**AI Security Gateway**](https://github.com/occludra/gateway): LLM firewall with PII redaction, prompt injection blocking for LLM APIs.
@@ -303,7 +303,7 @@
 - ![GitHub stars](https://img.shields.io/github/stars/EasyJailbreak/EasyJailbreak?style=social) [**Easy Jailbreak**](https://github.com/EasyJailbreak/EasyJailbreak): Python framework to generate adversarial jailbreak prompts
 - ![GitHub Repo stars](https://img.shields.io/github/stars/anthropic-experimental/agentic-misalignment?style=social) [**Agentic Misalignment**](https://github.com/anthropic-experimental/agentic-misalignment): Evaluation suite testing insider-threat behaviors (blackmail, leaks, harm) in autonomous LLM agents
 - ![GitHub stars](https://img.shields.io/github/stars/pdparchitect/llm-hacking-database?style=social) [**LLM Hacking Database**](https://github.com/pdparchitect/llm-hacking-database): Attacks against LLMs
-- ![GitHub stars](https://img.shields.io/github/stars/mik0w/pallms?style=social) [**PALLMs (Payloads for Attacking Large Language Models)**](https://github.com/mik0w/pallms)
+- ![GitHub stars](https://img.shields.io/github/stars/mik0w/pallms?style=social) [**PALLMs (Payloads for Attacking Large Language Models)**](https://github.com/mik0w/pallms): Collection of prompt injection and other LLM attack payloads
 - ![GitHub Repo stars](https://img.shields.io/github/stars/lucagioacchini/auto-pen-bench?style=social) [**AutoPenBench**](https://github.com/lucagioacchini/auto-pen-bench): Vulnerable containers benchmarking generative agents on penetration testing
 - [**JailbreakBench**](https://jailbreakbench.github.io/): Evaluating and analyzing jailbreak methods for LLMs
 - [**Helium Model Worldview Benchmark**](https://huggingface.co/datasets/HeliumTrades/helium-model-worldview-benchmark): 304 paired cue-swap prompts measuring refusal and bias flip consistency across models
@@ -315,8 +315,8 @@
 
 - [**ThreatModels**](https://github.com/jsotiro/ThreatModels/tree/main): Repository for LLM threat models
 - [**Pangea Attack Taxonomy**](https://pangea.cloud/resources/taxonomy/): Comprehensive taxonomy of AI/LLM attacks and vulnerabilities
-- [**AI Risk Taxonomy**](https://airisk.mit.edu/)
-- [**AIR-Bench 2024**](https://crfm.stanford.edu/helm/air-bench/latest/)
+- [**AI Risk Taxonomy**](https://airisk.mit.edu/): MIT repository of AI risks, with data on incidents, governance and mitigations
+- [**AIR-Bench 2024**](https://crfm.stanford.edu/helm/air-bench/latest/): AI safety benchmark based on risk categories from government regulations and company policies
 - [**Offsec Harness Index**](https://offsecharnesses.ai/): Offensive AI harnesses named in vendor, CERT, and government reports, including general agents used in operations.
 
 ---
@@ -324,10 +324,10 @@
 ## 🧪 Playground
 
 - ![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/AI-Red-Teaming-Playground-Labs?style=social) [**AI Red Teaming Playground Labs**](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs): AI red-teaming labs covering prompt injection, metaprompt extraction, and guardrail bypass
-- ![GitHub Repo stars](https://img.shields.io/github/stars/ReversecLabs/damn-vulnerable-llm-agent?style=social) [**Damn Vulnerable LLM Agent**](https://github.com/ReversecLabs/damn-vulnerable-llm-agent)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/ReversecLabs/damn-vulnerable-llm-agent?style=social) [**Damn Vulnerable LLM Agent**](https://github.com/ReversecLabs/damn-vulnerable-llm-agent): Vulnerable ReAct agent chatbot for practicing prompt injection
 - ![GitHub Repo stars](https://img.shields.io/github/stars/CyberSunil/LLMVault?style=social) [**LLMVault**](https://github.com/CyberSunil/LLMVault): Hands-on OWASP LLM Top 10 training lab and CTF
 - ![GitHub Repo stars](https://img.shields.io/github/stars/opena2a-org/damn-vulnerable-ai-agent?style=social) [**Damn Vulnerable AI Agent**](https://github.com/opena2a-org/damn-vulnerable-ai-agent): Intentionally vulnerable AI agent platform with API, MCP, and A2A attack labs
-- ![GitHub Repo stars](https://img.shields.io/github/stars/R3dShad0w7/PromptMe?style=social) [**PromptMe**](https://github.com/R3dShad0w7/PromptMe)
+- ![GitHub Repo stars](https://img.shields.io/github/stars/R3dShad0w7/PromptMe?style=social) [**PromptMe**](https://github.com/R3dShad0w7/PromptMe): Vulnerable LLM application with CTF challenges based on the OWASP Top 10 for LLMs
 - ![GitHub Repo stars](https://img.shields.io/github/stars/OWASP/PwnzzAI?style=social) [**PwnzzAI**](https://github.com/OWASP/PwnzzAI) OWASP LLM ToP 10 vulnerabilities
 - ![GitHub Repo stars](https://img.shields.io/github/stars/airtasystems/DVAIA-Damn-Vulnerable-AI-Application?style=social) [**DVAIA**](https://github.com/airtasystems/DVAIA-Damn-Vulnerable-AI-Application): Local lab for prompt injection, RAG poisoning, agent tool abuse, and multimodal attacks
 - [**Gandalf**](https://gandalf.lakera.ai/): Prompt injection wargame
@@ -382,7 +382,7 @@
 
 ## 🌟 Miscellaneous
 
-- [**LLM Security startups**](https://github.com/rushout09/llm-security-startups)
+- [**LLM Security startups**](https://github.com/rushout09/llm-security-startups): List of LLM security startups
 - [**LLM Security Problems at DEFCON31 Quals**](https://github.com/Nautilus-Institute/quals-2023/tree/main/pawan_gupta): The world's top security competition
 - [**0din GenAI Bug Bounty from Mozilla**](https://0din.ai): GenAI models threats (prompt injection, training data poisoning, DoS)
 - [**Adversarial Prompting**](https://www.promptingguide.ai/risks/adversarial): Documentation
